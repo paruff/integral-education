@@ -33,7 +33,7 @@
     "@docusaurus/types": "3.10.2",
     "@easyops-cn/docusaurus-search-local": "^0.55.3",
     "lefthook": "2.3.3",
-    "lighthouse": "^13.6.0",
+    "lighthouse": "^13.9.0",
     "puppeteer": "^26.3.0"
   },
   "browserslist": {

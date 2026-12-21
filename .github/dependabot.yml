@@ -17,3 +17,8 @@ updates:
     labels:
       - "dependencies"
       - "github-actions"
+    groups:
+      # CodeQL requires init/autobuild/analyze to run the same version.
+      codeql-action:
+        patterns:
+          - "github/codeql-action*"

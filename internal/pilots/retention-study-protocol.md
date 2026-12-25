@@ -90,6 +90,8 @@ QuickStart?" (yes / no / unsure, plus a free-text reason).
   learner uses the form until those checks are done.
 - Learners type their participant code into each form, so the pre-test and
   delayed test can be paired. The forms never ask for a name or email.
+- The form tool records the date and time of each response, to help check the
+  7-day gap. The consent wording must say so.
 - The Product Owner keeps the list matching contact details to codes, outside
   the form tool and the repository. It is used only to send the day-7
   reminder and to find a learner's records when they withdraw.

@@ -3,13 +3,13 @@
 > **Status:** Draft for the Product Owner. It does not choose or recommend a tool; the Product Owner picks in P5-01 (#530).
 > **Evidence:** the vendors' own pages, read 2026-12-25. Each claim links to its source. **UNVERIFIED** means the vendor's pages read did not confirm it. Nothing here was tested in a live form.
 
-**Main finding:** no candidate is confirmed to meet all three rules. Four document cookies or browser storage, which rule 1 forbids. The fifth, Formbricks, does not document its survey-page storage, and by its own description keeps fields that amount to a browser fingerprint. The Product Owner needs to settle rule 1 before picking (see [Decisions needed](#decisions-needed)).
+**Main finding:** LimeSurvey Cloud is the only candidate whose documented cookies fit the rules, provided its repeat-blocking cookie stays off. How long it keeps deleted responses is UNVERIFIED. Tally and CryptPad document browser storage that rule 1 forbids. Formbricks, by its own description, keeps fields that amount to a browser fingerprint. Google documents advertising cookies, though their use on form pages is UNVERIFIED.
 
 ## Rules used
 
-The rules in [analytics-decision.md](analytics-decision.md) were written for site analytics. Two of them (no per-visitor records, no ID that lasts across days) would rule out any paired pre-test and delayed test. The Product Owner approved these three rules for the form tool on 2026-12-25:
+The rules in [analytics-decision.md](analytics-decision.md) were written for site analytics. Two of them (no per-visitor records, no ID that lasts across days) would rule out any paired pre-test and delayed test. The Product Owner approved these three rules for the form tool on 2026-12-25, and the same day [amended rule 1](https://github.com/paruff/integral-education/issues/530#issuecomment-8065075832) to allow strictly necessary session cookies:
 
-1. **No tracking by the tool.** No cookies or other device storage set by the tool, no fingerprinting, no advertising or cross-site tracking, and nothing taken automatically from learners' stored progress or reflections.
+1. **No tracking by the tool.** No cookies or other device storage set by the tool, except strictly necessary session cookies. No fingerprinting, no advertising or cross-site tracking, and nothing taken automatically from learners' stored progress or reflections.
 2. **Study exception.** With consent, one record per random participant code, holding only test and survey answers. Only aggregates are published.
 3. **Contact details stay out.** The Product Owner keeps the contact-to-code list outside both the form tool and the repository. The form never asks for a name or email.
 
@@ -31,9 +31,9 @@ They are not yet written into `analytics-decision.md` or the [study protocol](ht
 
 | Tool | 1. No tracking by the tool | 2. One record per code, answers only | 3. No contact details |
 |---|---|---|---|
-| **LimeSurvey Cloud** | **Not met as written:** short-lived cookies, no lasting ID by default | Possible: ask for the code as a question and leave IP, referrer and timings off | Possible |
-| **Tally** | **Not met as written:** Respondent ID in local storage | Possible: ask for the code, or pass it in the link as a [hidden field](https://tally.so/help/hidden-fields). Other automatic fields: UNVERIFIED | Possible |
-| **CryptPad** | **Not met as written:** storage that lasts across visits | Possible: ask for the code as a question | Possible: [guests can respond](https://docs.cryptpad.org/en/user_guide/apps/form.html) without an account |
+| **LimeSurvey Cloud** | **Met on its documentation, not tested:** only session and security cookies, provided "Set cookie to prevent repeated participation" stays off | Possible: ask for the code as a question and leave IP, referrer and timings off | Possible |
+| **Tally** | **Not met:** Respondent ID in local storage | Possible: ask for the code, or pass it in the link as a [hidden field](https://tally.so/help/hidden-fields). Other automatic fields: UNVERIFIED | Possible |
+| **CryptPad** | **Not met:** storage that lasts across visits | Possible: ask for the code as a question | Possible: [guests can respond](https://docs.cryptpad.org/en/user_guide/apps/form.html) without an account |
 | **Formbricks Cloud** | **Not met:** Formbricks calls the fields it keeps [a browser fingerprint](https://formbricks.com/docs/surveys/embedded-data/reserved-fields#anonymize-responses) when combined | **Not met:** those extra fields are stored with each response | Possible |
 | **Google Forms** | **Not met:** Google says the NID cookie [can be used to show ads](https://policies.google.com/technologies/cookies?hl=en) to signed-out users. Whether form pages do so: UNVERIFIED | Possible in the response sheet; what Google keeps separately is outside your control | Possible: keep email collection off, and "Limit to 1 response" off because it [requires sign-in](https://support.google.com/docs/answer/2839588?hl=en) |
 
@@ -55,10 +55,9 @@ They are not yet written into `analytics-decision.md` or the [study protocol](ht
 
 [LimeSurvey](https://www.limesurvey.org/manual/Data_protection) and [Formbricks](https://formbricks.com/pricing) can also be self-hosted. The owner would then control location and deletion, but would have to run and secure a server.
 
-## Decisions needed
+## Decision needed
 
-1. **Does rule 1 stay as written?** If so, none of these tools is confirmed to pass, and the study needs another way to collect answers. The alternative is to allow storage that is strictly needed to run the form. The owner would then set the limit: for example, only cookies that expire within a day, or also storage that lasts across visits.
-2. **Which tool?** Record the choice and the reason in `analytics-decision.md` before any learner uses the form (P5-01).
+**Which tool?** Record the choice and the reason in `analytics-decision.md` before any learner uses the form (P5-01).
 
 ## Before the form is used
 

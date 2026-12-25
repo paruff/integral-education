@@ -49,9 +49,9 @@ const internalSidebar = {
       type: 'category',
       label: 'Pilots',
       items: [
-        'pilots/pilot-pathway-integral-foundations',
-        'pilots/pilot-pathway-shadow-foundations',
-        'pilots/pilot-runbook-20-40',
+        'pilots/archive/pilot-pathway-integral-foundations',
+        'pilots/archive/pilot-pathway-shadow-foundations',
+        'pilots/archive/pilot-runbook-20-40',
         'pilots/pilot-revision-report-template',
         'pilots/stage-language-cognitive-interview',
       ],

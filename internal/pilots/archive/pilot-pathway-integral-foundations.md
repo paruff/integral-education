@@ -31,7 +31,7 @@ Related backlog issue: E5-1.
 
 ### Levels
 
-Levels use the L1–L4 bands defined in the [AQAL Competency Map](../../docs/maps/aqal-competency-map): L1 (Foundational) → L2 (Differentiated) → L3 (Integrative) → L4 (Transformative).
+Levels use the L1–L4 bands defined in the [AQAL Competency Map](../../../docs/maps/aqal-competency-map): L1 (Foundational) → L2 (Differentiated) → L3 (Integrative) → L4 (Transformative).
 
 - Entry level assumption: L1–L2 (learners can name basic concepts and apply them in familiar contexts).
 - Progression target: L2–L3 (learners apply concepts independently across moderately novel contexts by week 4).
@@ -304,7 +304,7 @@ Passing threshold: ≥ 11 / 15 (sum across all dimensions).
 
 ## Evidence and Citations
 
-Evidence quality tiers follow the definitions in the [Evidence Vetting Checklist](../quality/evidence-vetting-checklist): Tier 1 = RCT or meta-analysis; Tier 2 = strong observational or systematic review; Tier 3 = theoretical or expert consensus.
+Evidence quality tiers follow the definitions in the [Evidence Vetting Checklist](../../quality/evidence-vetting-checklist): Tier 1 = RCT or meta-analysis; Tier 2 = strong observational or systematic review; Tier 3 = theoretical or expert consensus.
 
 | Claim | Source | Evidence Quality Tier | Caveat |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # Product Design
 
-> **Status:** Draft, awaiting design review (gate record: [review.md](review.md))
+> **Status:** Accepted by the Product Owner, 2026-12-25 ([review.md](review.md))
 > **Date:** 2026-10-24
 > **Implements:** [specification.md](specification.md) (what to build), which
 > serves [intent.md](intent.md). Tasks: [plan.md](plan.md).

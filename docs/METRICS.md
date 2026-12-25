@@ -34,8 +34,8 @@ Sitzmann et al., 2010).
 
 ### P9-06 decision rule `[HUMAN-REQUIRED]`
 
-Recommended by the planning audit on 2026-11-13. **Not yet confirmed:** the
-Product Owner confirms or changes the numbers by 2026-11-30. The thresholds
+Recommended by the planning audit on 2026-11-13. Confirmed unchanged by the
+Product Owner on 2026-12-25 (`docs/product/review.md`). The thresholds
 are judgment values with no research source. Both measures are proxies
 (`docs/product/analytics-decision.md`).
 

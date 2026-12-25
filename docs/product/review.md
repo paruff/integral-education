@@ -53,3 +53,8 @@ Append new rows at the bottom. Scope is `product` or a feature slug.
 | 2026-11-13 | product | Spec | [specification.md](specification.md): FR-19 target and acceptance, NFR-07 added | Pending | @paruff | the PR adding this row |
 | 2026-11-13 | product | Plan | [plan.md](plan.md): goals, owner's queue, Spec column, Later, archive | Pending | @paruff | the PR adding this row |
 | 2026-11-13 | product | Design | [design.md](design.md) is still Draft; no Design-gate row exists for the file as a whole | Pending | @paruff | — |
+| 2026-12-25 | product | Intent | [intent.md](intent.md): 2026-11-13 revision | Approved | @paruff | the PR adding this row |
+| 2026-12-25 | product | Spec | [specification.md](specification.md): 2026-11-13 revision | Approved | @paruff | the PR adding this row |
+| 2026-12-25 | product | Plan | [plan.md](plan.md): 2026-11-13 revision | Approved | @paruff | the PR adding this row |
+| 2026-12-25 | product | Design | [design.md](design.md) | Approved | @paruff | the PR adding this row |
+| 2026-12-25 | product | Plan | P9-06 rule in [METRICS.md](../METRICS.md): 30 views per site, 30 hub entries, switch rate 25% or lower | Confirmed unchanged | @paruff | the PR adding this row |

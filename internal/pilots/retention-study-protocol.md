@@ -59,8 +59,12 @@ headline analysis and kept in a sensitivity analysis.
 - Exclude the shadow-work QuickStart from this study (self-paced shadow work
   needs the stop rules and screening in the safety skill; run it only after
   `safety-review` signs off).
-- Participation is voluntary and withdrawable at any time, with data
-  deleted on request.
+- Participation is voluntary and withdrawable at any time.
+- Data is deleted on request up to a withdrawal cut-off date, stated in the
+  consent sheet. Set it before recruiting, after the last expected delayed
+  test, and start the analysis only once it has passed. For a later request,
+  delete whatever individual data is still held; group results already
+  calculated stay.
 - Draft consent wording is in `retention-study-consent.md`. No one is
   recruited until a human approves it `[HUMAN-REQUIRED]`.
 

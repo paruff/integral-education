@@ -53,7 +53,7 @@ Replace `[YOUR NAME]`, `[CONTACT]`, `[MINUTES]`, `[COUNTRY]`, `[BACKUP PERIOD]`,
 
 **How long we keep it.** We delete the contact list and individual answers by [DELETION DATE]. The survey service may hold backup copies for up to [BACKUP PERIOD] after that.
 
-**If you change your mind.** Send your code to [CONTACT] by [WITHDRAWAL DATE] and ask us to delete your data. We'll delete your answers, any copies we made and your contact details. After that date your answers may already be part of the group results, which we can't undo.
+**If you change your mind.** Send your code to [CONTACT] by [WITHDRAWAL DATE] and ask us to delete your data. We'll delete your answers, any copies we made and your contact details. After that date we'll still delete any individual answers we hold, but we can't remove them from group results we have already calculated.
 
 **Questions or concerns:** [YOUR NAME], [CONTACT]
 
@@ -90,7 +90,7 @@ Send it only after the deletion is done. If the request comes after [WITHDRAWAL 
 ## 5. To settle before approval
 
 - [ ] **Backup period.** How long LimeSurvey keeps deleted responses is UNVERIFIED. Ask LimeSurvey; don't fill `[BACKUP PERIOD]` with a guess.
-- [ ] **Withdrawal and deletion dates.** The protocol promises deletion on request with no end date. This draft adds a cut-off, because published averages can't be undone. Accept it and update the protocol, or remove it.
+- [ ] **Withdrawal and deletion dates.** The Product Owner kept the withdrawal cut-off on 2026-12-25, and the protocol (§4) now includes it. Still to do: set `[WITHDRAWAL DATE]` after the last expected delayed test, and `[DELETION DATE]` on or after it.
 - [ ] **Progress summary.** The protocol doesn't say how a learner sends it or how it is matched to a code. An emailed file links a name to the data. Settle this or remove the optional section and box.
 - [ ] **Consent record.** The ticks are stored with the code in LimeSurvey, so no name or signature is collected. Confirm that is enough.
 - [ ] **Legal and ethics review.** Decide whether the study needs an ethics review, and whether the privacy law where participants live requires more, such as a legal basis or a complaints contact.

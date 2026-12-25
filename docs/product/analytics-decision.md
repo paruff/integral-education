@@ -105,14 +105,16 @@ learner's pre-test with their own delayed test, so it needs one record per
 participant code. The analytics rules themselves don't change.
 
 **Rules for the form tool** (approved by @paruff, 2026-12-25;
-[cookie exception](https://github.com/paruff/integral-education/issues/530#issuecomment-8065075832)):
+[cookie exception](https://github.com/paruff/integral-education/issues/530#issuecomment-8065075832),
+[date stamps](https://github.com/paruff/integral-education/issues/530#issuecomment-8065565579)):
 
 1. **No tracking by the tool.** No cookies or other device storage set by the
    tool, except strictly necessary session cookies. No fingerprinting, no
    advertising or cross-site tracking, and nothing taken automatically from
    learners' stored progress or reflections.
 2. **Study exception.** With consent, one record per random participant code,
-   holding only test and survey answers. Only aggregates are published.
+   holding only test and survey answers and the form's date stamps. Only
+   aggregates are published.
 3. **Contact details stay out.** The Product Owner keeps the contact-to-code
    list outside both the form tool and the repository. The form never asks for
    a name or email.
@@ -129,17 +131,17 @@ LimeSurvey then [locks most of them](https://www.limesurvey.org/manual/Notificat
 
 - "Set cookie to prevent repeated participation", Save IP address, Save
   referrer URL and Save timings: all off.
-- The participant code is a question in the form. Don't use access codes with
-  "Anonymized responses" on: that
-  [removes the link](https://www.limesurvey.org/manual/Set_up_an_anonymous_survey)
-  needed to pair the two tests.
+- Date stamp: on. It records when each response was started, last changed and
+  submitted, which helps check the 7-day gap.
+- "Anonymized responses": off. With it on, LimeSurvey
+  [replaces the submission date and removes the link](https://www.limesurvey.org/manual/Set_up_an_anonymous_survey)
+  between access codes and answers.
+- The participant code is a question in the form.
 
 **Open, to settle before any learner uses the form:**
 
 - Hosting country (chosen by the Product Owner).
-- Whether to keep date stamps. They are on by default and help check the
-  7-day gap, but rule 2 allows only answers, so keeping them needs the Product
-  Owner's approval.
+- Consent wording that tells learners dates and times are recorded.
 - How long LimeSurvey keeps deleted responses and backups, and whether the
   free plan's limits fit the study: both UNVERIFIED.
 - A devtools check of cookies and storage on the live form, and a test

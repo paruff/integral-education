@@ -6,7 +6,8 @@
 provisional until the analytics checks (#586) are done.
 Analytics went live on production on 2026-10-21 (GoatCounter, #586), so
 aggregate counts start from that date. The delayed retention score needs the
-retention study (#628) and the learner-export metrics need P10-03. No value
+retention study (#628). The process metrics are computed in the learner's
+browser, and the first retention study does not collect them. No value
 below is an estimate; a blank means "not measured".
 
 Order matters: the delayed retention score is the headline. Process metrics
@@ -16,9 +17,9 @@ Sitzmann et al., 2010).
 | Tier | Metric | Source | Target | Baseline (date) |
 | --- | --- | --- | --- | --- |
 | Outcome | Delayed retention score, ≥7 days after the pathway | Retention study (`internal/pilots/retention-study-protocol.md`) | Effect size with interval, for the studied QuickStart | Not measured: the retention study (#628) has not run (2026-12-25) |
-| Process | Reviews completed within 2 days of due | Learner export (P10-03) | ≥60% for active learners | Not measured: no learner exports collected (2026-12-25) |
-| Process | Calibration gap | Learner export | Falling over a pathway | Not measured: no learner exports collected (2026-12-25) |
-| Process | Pathway completion; return within 7 and 30 days | Learner export; analytics for the aggregate completion proxy | Baseline first, then per-site trend | 26 visits across all pages, 2026-10-21 to 2026-12-16 (may include automated traffic). Completion proxy and return rates not measured: too few visits; no learner exports |
+| Process | Reviews completed within 2 days of due | Learner's browser only (P10-02) | ≥60% for active learners | Not measured: the first study does not collect it (2026-12-25) |
+| Process | Calibration gap | Learner's browser only (P10-02) | Falling over a pathway | Not measured: the first study does not collect it (2026-12-25) |
+| Process | Pathway completion; return within 7 and 30 days | Learner's browser only (P10-02); analytics for the aggregate completion proxy | Baseline first, then per-site trend | 26 visits across all pages, 2026-10-21 to 2026-12-16 (may include automated traffic). Completion proxy not measured: too few visits. Return rates not measured: the first study does not collect them |
 | Fit | Learners switching stage site after first visit | Hub analytics (aggregate) | Baseline; a high rate signals mis-placement | Not measured: no hub events seen in the figures read on 2026-12-25 (#586) |
 | Self-report | Perceived usefulness, comfort with stage language | Study survey | Reported separately | Not measured: no study survey yet (2026-12-25) |
 | Guardrail | Accessibility violations; safety reports; build | CI, issues | 0; reviewed within 72h; green | Build green (2026-12-25). Accessibility violations and safety reports not counted |

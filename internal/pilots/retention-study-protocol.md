@@ -76,10 +76,6 @@ drafted with AI and validated by a human (P5-02, `[HUMAN-REQUIRED]`).
 Two parallel item sets (A and B) are used so the pre-test and delayed test
 differ; set assignment is randomised per learner.
 
-**Process (from the learner's browser, shared only by export, P10-03):**
-reviews completed within 2 days of due, calibration gap, pathway
-completion, return within 7 and 30 days.
-
 **Self-report (separate table, never headline):** perceived usefulness,
 comfort with the stage language, and "Did you pick the right starting
 QuickStart?" (yes / no / unsure, plus a free-text reason).
@@ -87,8 +83,9 @@ QuickStart?" (yes / no / unsure, plus a free-text reason).
 ## 6. Data Handling
 
 - No identifiers in the data file; learners get a random participant code.
-- Process metrics leave the browser only through the learner-controlled
-  export, after they see its contents (NFR-05).
+- The study collects no progress data from the learner's browser (reviews,
+  calibration, completion or return visits), and learners are not asked to
+  share it.
 - No reflections or card answers are collected. Test and survey responses are
   entered into the study's forms only.
 - The form tool is LimeSurvey Cloud. Its rules, required settings and open

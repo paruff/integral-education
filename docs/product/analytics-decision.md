@@ -25,6 +25,9 @@ analytics. The other option, no analytics at all, was not chosen.
 
 ## Rules
 
+These rules cover site analytics only. The retention study's test form has its
+own rules: see [Study test form](#study-test-form-p5-01).
+
 Allowed:
 
 - Page views per page and per site, referrer and broad device type, as
@@ -93,3 +96,51 @@ Cloudflare Web Analytics. Their feature claims have not been verified here.
   and `choose-again` clicks register on the dashboard.
 - **Open:** whether the GoatCounter export is enough for the P10-04
   baseline has not been confirmed.
+
+## Study test form (P5-01)
+
+The retention study needs a form tool, which is a new data processor. The
+analytics rules above can't apply to it as written: the study pairs each
+learner's pre-test with their own delayed test, so it needs one record per
+participant code. The analytics rules themselves don't change.
+
+**Rules for the form tool** (approved by @paruff, 2026-12-25;
+[cookie exception](https://github.com/paruff/integral-education/issues/530#issuecomment-8065075832)):
+
+1. **No tracking by the tool.** No cookies or other device storage set by the
+   tool, except strictly necessary session cookies. No fingerprinting, no
+   advertising or cross-site tracking, and nothing taken automatically from
+   learners' stored progress or reflections.
+2. **Study exception.** With consent, one record per random participant code,
+   holding only test and survey answers. Only aggregates are published.
+3. **Contact details stay out.** The Product Owner keeps the contact-to-code
+   list outside both the form tool and the repository. The form never asks for
+   a name or email.
+
+**Tool chosen:** LimeSurvey Cloud, by @paruff, 2026-12-25
+([decision](https://github.com/paruff/integral-education/issues/530#issuecomment-8065164241)), from [form-tool-shortlist.md](form-tool-shortlist.md).
+
+**Why:** it is the only shortlisted tool whose documented cookies fit rule 1:
+[a session cookie and a security cookie](https://www.limesurvey.org/manual/Data_protection#Cookies_LimeSurvey_sets).
+This comes from its documentation and has not been tested.
+
+**Required settings**, checked before the survey is activated because
+LimeSurvey then [locks most of them](https://www.limesurvey.org/manual/Notifications_%26_data):
+
+- "Set cookie to prevent repeated participation", Save IP address, Save
+  referrer URL and Save timings: all off.
+- The participant code is a question in the form. Don't use access codes with
+  "Anonymized responses" on: that
+  [removes the link](https://www.limesurvey.org/manual/Set_up_an_anonymous_survey)
+  needed to pair the two tests.
+
+**Open, to settle before any learner uses the form:**
+
+- Hosting country (chosen by the Product Owner).
+- Whether to keep date stamps. They are on by default and help check the
+  7-day gap, but rule 2 allows only answers, so keeping them needs the Product
+  Owner's approval.
+- How long LimeSurvey keeps deleted responses and backups, and whether the
+  free plan's limits fit the study: both UNVERIFIED.
+- A devtools check of cookies and storage on the live form, and a test
+  response submitted, exported and deleted.

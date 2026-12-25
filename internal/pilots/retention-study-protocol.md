@@ -83,8 +83,18 @@ QuickStart?" (yes / no / unsure, plus a free-text reason).
 - No identifiers in the data file; learners get a random participant code.
 - Process metrics leave the browser only through the learner-controlled
   export, after they see its contents (NFR-05).
-- No reflections or card answers are collected. Test responses are entered
-  into the test form only.
+- No reflections or card answers are collected. Test and survey responses are
+  entered into the study's forms only.
+- The form tool is LimeSurvey Cloud. Its rules, required settings and open
+  checks are in `docs/product/analytics-decision.md` § Study test form. No
+  learner uses the form until those checks are done.
+- Learners type their participant code into each form, so the pre-test and
+  delayed test can be paired. The forms never ask for a name or email.
+- The Product Owner keeps the list matching contact details to codes, outside
+  the form tool and the repository. It is used only to send the day-7
+  reminder and to find a learner's records when they withdraw.
+- On withdrawal, delete the learner's records from the form tool and from
+  every exported copy, then their entry in the contact list.
 - Store data outside the repository. Publish only aggregates.
 
 ## 7. Analysis

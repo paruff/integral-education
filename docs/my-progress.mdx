@@ -10,6 +10,8 @@ import Link from '@docusaurus/Link';
 import { useState } from 'react';
 import MixedReview from '@site/src/components/MixedReview';
 import { MAIN_SITE_ID, readLearnerData } from '@site/src/utils/learnerData';
+import { useDocsVersion } from '@docusaurus/plugin-content-docs/client';
+import { moduleTitle } from '@site/src/utils/moduleTitle';
 import { computeMetrics, buildExport } from '@site/src/utils/metrics';
 import pathways from '@site/src/data/pathways.json';
 
@@ -35,7 +37,7 @@ export function MetricsExport({ summary }) {
       {shown && (
         <>
           <pre>{text}</pre>
-          <p style={{ fontSize: '0.9rem' }}>Only counts. No card text, answers, ratings, reflections or dates of your visits.</p>
+          <p style={{ fontSize: '0.9rem' }}>Only counts and pathway names. No card text, answers, ratings, reflections or dates of your visits.</p>
           <button className="button button--primary button--sm" onClick={save}>Save this file</button>
         </>
       )}
@@ -88,6 +90,7 @@ export function LearningMetrics({ data }) {
 
 export function ProgressDashboard() {
   const { data, siteId, isAvailable, clear, completedCount, getDaysSinceLastActivity, hasLineProfile, getDueReviews, getMixedReview, recordRetrievalReview } = useProgress();
+  const { docs } = useDocsVersion();
   const [mixedSession, setMixedSession] = useState(null);
   const [storedData, setStoredData] = useState(null);
 
@@ -209,7 +212,7 @@ export function ProgressDashboard() {
               if (!mod) return null;
               return (
                 <tr key={id}>
-                  <td>{id.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase())}</td>
+                  <td>{moduleTitle(id, docs)}</td>
                   <td>{mod.level ? `Level ${mod.level}` : '—'}</td>
                   <td>{mod.completed ? '✓' : '—'}</td>
                   <td>{mod.lastVisited ? new Date(mod.lastVisited).toLocaleDateString() : '—'}</td>

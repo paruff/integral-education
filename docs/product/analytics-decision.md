@@ -54,7 +54,7 @@ counted and what isn't.
 | FR-19 metric | Source after this decision |
 | --- | --- |
 | Pathway completion | Local (P10-02). Analytics adds an aggregate proxy: views of a QuickStart's last step divided by views of its first step |
-| Return within 7 and 30 days | **Local only.** Cookieless analytics can't tell a returning visitor from a new one, so return rates are computed only in the learner's browser (P10-02). The first retention study does not collect them |
+| Return within 7 and 30 days | **Local only.** Cookieless analytics can't tell a returning visitor from a new one, so return rates are computed only in the learner's browser (P10-02) |
 | Stage-site switch rate | Aggregate proxy: "choose again" events divided by hub-to-site entries. It is not a per-learner rate |
 
 Both proxies must be labelled as proxies wherever they're reported.

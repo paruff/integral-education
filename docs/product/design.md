@@ -145,7 +145,7 @@ something is undecided.
   Site-wide counts come from cookieless, aggregate-only analytics
   (FR-19; [analytics-decision.md](analytics-decision.md)).
 - **How it works:** `useProgress` data → metrics computed on the progress
-  page (P10-02) → learner-controlled export for studies (P10-03).
+  page (P10-02) → learner-controlled export for their own records (P10-03).
   GoatCounter loads only in the deploy build on `main` (`analytics.js`) and
   counts page views plus two hub events.
 - **Trade-offs:** return rates stay local only; switch and completion rates

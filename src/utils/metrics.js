@@ -94,8 +94,9 @@ export function computeMetrics(data = {}, pathways = [], now = new Date()) {
   };
 }
 
-// The only fields that can leave the browser (P10-03). Counts and rates only:
-// no card text, answers, ratings, reflections or dates.
+// What the learner can save to their own device (P10-03). Counts and pathway titles only:
+// no card text, answers, ratings, reflections or dates of visits. Titles, not ids: an id can
+// contain stage names (FR-17).
 export function buildExport(metrics, now = new Date()) {
   const { reviews, calibration, returns, pathways } = metrics;
   return {
@@ -103,6 +104,6 @@ export function buildExport(metrics, now = new Date()) {
     reviews: { onTime: reviews.onTime, total: reviews.total },
     calibration: { missed: calibration.missed, pairs: calibration.pairs },
     returns: { distinctDays: returns.distinctDays, within7: returns.within7, within30: returns.within30 },
-    pathways: pathways.map((p) => ({ id: p.id, done: p.done, total: p.total })),
+    pathways: pathways.map((p) => ({ title: p.title, done: p.done, total: p.total })),
   };
 }

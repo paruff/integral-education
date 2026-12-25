@@ -105,17 +105,17 @@ test('cardId is stable across spacing and case, and differs between questions', 
   assert.notEqual(cardId('What is a loop?'), cardId('What is a cycle?'));
 });
 
-test('buildExport keeps counts only: no titles, dates of activity or card data', () => {
+test('buildExport keeps counts and pathway titles only: no ids, dates of activity or card data', () => {
   const m = computeMetrics(
     { modules: { a: { completed: true } }, activityDays: ['2026-10-01'], reviewLog: [{ cardId: 'x', dueDate: '2026-10-01', reviewedAt: '2026-10-01', remembered: true }] },
-    [{ id: 'p', title: 'Secret title', modules: ['a', 'b'] }],
+    [{ id: 'pathway-id', title: 'Path title', modules: ['a', 'b'] }],
     new Date('2026-10-02'),
   );
   const out = buildExport(m, new Date('2026-10-02'));
   assert.equal(out.exportedOn, '2026-10-02');
-  assert.deepEqual(out.pathways, [{ id: 'p', done: 1, total: 2 }]);
+  assert.deepEqual(out.pathways, [{ title: 'Path title', done: 1, total: 2 }]);
   const text = JSON.stringify(out);
-  for (const leak of ['Secret title', 'firstDay', 'cardId', '"x"']) assert.ok(!text.includes(leak), leak);
+  for (const leak of ['pathway-id', 'firstDay', 'cardId', '"x"']) assert.ok(!text.includes(leak), leak);
 });
 
 test('activity days follow the learner\'s clock, not UTC', () => {

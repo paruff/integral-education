@@ -47,8 +47,6 @@ Replace `[YOUR NAME]`, `[CONTACT]`, `[MINUTES]`, `[COUNTRY]`, `[BACKUP PERIOD]`,
 
 **What stays on your device.** Your progress, review answers and reflections on the learning site stay in your browser. We can't see them.
 
-**Optional: sharing your progress summary.** You can choose to download a short summary from the My Progress page and share it with us. It holds counts of your reviews, visits and completed modules, never your answers or reflections. You see it before you save it. You can take part without sharing it.
-
 **What we publish.** Only group results, such as averages. We won't publish your individual answers or quote what you write, and we leave out results for any group smaller than five people.
 
 **How long we keep it.** We delete the contact list and individual answers by [DELETION DATE]. The survey service may hold backup copies for up to [BACKUP PERIOD] after that.
@@ -59,19 +57,13 @@ Replace `[YOUR NAME]`, `[CONTACT]`, `[MINUTES]`, `[COUNTRY]`, `[BACKUP PERIOD]`,
 
 ## 2. Consent questions (first page of the first form)
 
-Every box starts unticked. Someone who doesn't tick all the required boxes can't continue to the quiz.
-
-Required:
+Every box starts unticked. Someone who doesn't tick all the boxes can't continue to the quiz.
 
 - [ ] I am 18 or over.
 - [ ] I have read the information sheet and had the chance to ask questions.
 - [ ] I understand that taking part is my choice, and that I can stop at any time without giving a reason.
 - [ ] I understand that my answers and the date and time of each form are recorded under a code, and that my contact details are kept separately.
 - [ ] I agree to take part in this study.
-
-Optional:
-
-- [ ] I may share my progress summary from the My Progress page. I can change my mind.
 
 Participant code: ______
 
@@ -91,7 +83,6 @@ Send it only after the deletion is done. If the request comes after [WITHDRAWAL 
 
 - [ ] **Backup period.** How long LimeSurvey keeps deleted responses is UNVERIFIED. Ask LimeSurvey; don't fill `[BACKUP PERIOD]` with a guess.
 - [ ] **Withdrawal and deletion dates.** The Product Owner kept the withdrawal cut-off on 2026-12-25, and the protocol (§4) now includes it. Still to do: set `[WITHDRAWAL DATE]` after the last expected delayed test, and `[DELETION DATE]` on or after it.
-- [ ] **Progress summary.** The protocol doesn't say how a learner sends it or how it is matched to a code. An emailed file links a name to the data. Settle this or remove the optional section and box.
 - [ ] **Consent record.** The ticks are stored with the code in LimeSurvey, so no name or signature is collected. Confirm that is enough.
 - [ ] **Legal and ethics review.** Decide whether the study needs an ethics review, and whether the privacy law where participants live requires more, such as a legal basis or a complaints contact.
 - [ ] **Contact details.** Confirm who holds the contact list and where.

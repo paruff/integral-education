@@ -61,6 +61,8 @@ headline analysis and kept in a sensitivity analysis.
   `safety-review` signs off).
 - Participation is voluntary and withdrawable at any time, with data
   deleted on request.
+- Draft consent wording is in `retention-study-consent.md`. No one is
+  recruited until a human approves it `[HUMAN-REQUIRED]`.
 
 ## 5. Measures
 

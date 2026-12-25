@@ -8,7 +8,8 @@
 - Verify claims/citations; mark uncertainty. Never fabricate citations, evidence, or safety outcomes.
 - Do not generate therapy/diagnosis/clinical claims.
 - Respect `[COPILOT]`, `[HUMAN-RECOMMENDED]`, `[HUMAN-REQUIRED]` boundaries.
-- Keep scope small and testable; confirm scope (files to read/change, 2-sentence plan) before Agent Mode.
+- Keep scope small and testable. Ask a human before changing CI or deploy config, deleting
+  content, or touching Tier2/3 shadow material; other work proceeds and is reviewed in its PR.
 - No Tier2/3 shadow content without human sign-off. No required module-flow break.
 - No docs/nav merge without `npm run build` pass.
 - GitOps: `main` is the deploy source of truth — no direct pushes or force-push, no

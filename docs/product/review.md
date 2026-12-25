@@ -58,3 +58,4 @@ Append new rows at the bottom. Scope is `product` or a feature slug.
 | 2026-12-25 | product | Plan | [plan.md](plan.md): 2026-11-13 revision | Approved | @paruff | the PR adding this row |
 | 2026-12-25 | product | Design | [design.md](design.md) | Approved | @paruff | the PR adding this row |
 | 2026-12-25 | product | Plan | P9-06 rule in [METRICS.md](../METRICS.md): 30 views per site, 30 hub entries, switch rate 25% or lower | Confirmed unchanged | @paruff | the PR adding this row |
+| 2026-12-25 | product | Plan | P9-06: 26 visits across all pages, 2026-10-21 to 2026-12-16, below the minimum of 30. Proxies not computed | Extended once to 2027-01-13; no go, revise or stop yet | @paruff | the PR adding this row |

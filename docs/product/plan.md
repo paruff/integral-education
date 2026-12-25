@@ -63,7 +63,7 @@ the current goal waits in its own phase or in [Later](#later-no-milestone).
 | G1 | Learning lasts: retrieval, calibration, mastery in every module | `check-retention.mjs` 77/77 in CI | P2 | #550 | Done 2026-10-18 |
 | G2 | Every module applies the toolkit, with visuals and evidence tiers | P3-03 worklist Result column complete; `check-toolkit.mjs` passes | P3, P8 | #551 | Open: P3-03, P3-04 |
 | G3 | Self-paced pathways supply the structure a teacher would | `check-quickstarts.mjs` 13/13 | P4 | #552 | Done 2026-10-19 |
-| G4 | One stage site, measured against the main site | P9-06 decision and its numbers in [review.md](review.md) | P9 | #553 | **Current.** Decision due 2026-12-16 |
+| G4 | One stage site, measured against the main site | P9-06 decision and its numbers in [review.md](review.md) | P9 | #553 | **Current.** Extended once; decision due 2027-01-13 |
 | G5 | We know whether learning works | Retention report committed (P5-03); values in `docs/METRICS.md` (P10-04a) | P5, P10 | #554 | Open. P5 starts after G4 |
 | G6 | Content meets its own quality rules | Validator 77/77, warnings fail CI | P6 | #555 | Done 2026-10-21 |
 | G7 | Deterministic build | Deployed artifact is the tested artifact | P11 | #556 | Done 2026-10-21 |

@@ -2,7 +2,8 @@
 
 ## Learning metrics (FR-19)
 
-**Status:** structure only (P10-04, #535). **No baseline values yet.**
+**Status:** first baseline recorded 2026-12-25 (P10-04a, #669). It is
+provisional until the analytics checks (#586) are done.
 Analytics went live on production on 2026-10-21 (GoatCounter, #586), so
 aggregate counts start from that date. The delayed retention score needs the
 retention study (#628) and the learner-export metrics need P10-03. No value
@@ -14,13 +15,13 @@ Sitzmann et al., 2010).
 
 | Tier | Metric | Source | Target | Baseline (date) |
 | --- | --- | --- | --- | --- |
-| Outcome | Delayed retention score, ≥7 days after the pathway | Retention study (`internal/pilots/retention-study-protocol.md`) | Effect size with interval, for the studied QuickStart | _not measured_ |
-| Process | Reviews completed within 2 days of due | Learner export (P10-03) | ≥60% for active learners | _not measured_ |
-| Process | Calibration gap | Learner export | Falling over a pathway | _not measured_ |
-| Process | Pathway completion; return within 7 and 30 days | Learner export; analytics for the aggregate completion proxy | Baseline first, then per-site trend | _not measured_ |
-| Fit | Learners switching stage site after first visit | Hub analytics (aggregate) | Baseline; a high rate signals mis-placement | _not measured_ |
-| Self-report | Perceived usefulness, comfort with stage language | Study survey | Reported separately | _not measured_ |
-| Guardrail | Accessibility violations; safety reports; build | CI, issues | 0; reviewed within 72h; green | _not measured_ |
+| Outcome | Delayed retention score, ≥7 days after the pathway | Retention study (`internal/pilots/retention-study-protocol.md`) | Effect size with interval, for the studied QuickStart | Not measured: the retention study (#628) has not run (2026-12-25) |
+| Process | Reviews completed within 2 days of due | Learner export (P10-03) | ≥60% for active learners | Not measured: no learner exports collected (2026-12-25) |
+| Process | Calibration gap | Learner export | Falling over a pathway | Not measured: no learner exports collected (2026-12-25) |
+| Process | Pathway completion; return within 7 and 30 days | Learner export; analytics for the aggregate completion proxy | Baseline first, then per-site trend | 26 visits across all pages, 2026-10-21 to 2026-12-16 (may include automated traffic). Completion proxy and return rates not measured: too few visits; no learner exports |
+| Fit | Learners switching stage site after first visit | Hub analytics (aggregate) | Baseline; a high rate signals mis-placement | Not measured: no hub events seen in the figures read on 2026-12-25 (#586) |
+| Self-report | Perceived usefulness, comfort with stage language | Study survey | Reported separately | Not measured: no study survey yet (2026-12-25) |
+| Guardrail | Accessibility violations; safety reports; build | CI, issues | 0; reviewed within 72h; green | Build green (2026-12-25). Accessibility violations and safety reports not counted |
 
 ### Recording the baseline `[HUMAN-REQUIRED]`
 
@@ -48,6 +49,9 @@ are judgment values with no research source. Both measures are proxies
 - **Revise:** one of the two holds. **Stop:** neither holds.
 - **Extend:** if the minimum is not met, one extension to 2027-01-13. If
   it is still not met, record "inconclusive" and build no further site.
+- **Extended 2026-12-25:** 26 visits across all pages in the window
+  (GoatCounter reports visits), so neither minimum was met. The window now
+  ends 2027-01-13.
 - **Copy freeze:** no changes to `sites/clear-thinking/overrides/` until
   the decision. Reader findings are logged below and applied afterwards.
 

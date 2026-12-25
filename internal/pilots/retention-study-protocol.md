@@ -9,7 +9,7 @@ tags: [pilot, retention, fr-15, fr-19]
 ## Self-Paced Retention Study Protocol
 
 **Status:** draft for human review (P5-01, #530). Supersedes the facilitated
-runbook in `pilot-runbook-20-40.md` (#20). Recruiting, consent, item
+runbook in `archive/pilot-runbook-20-40.md` (#20). Recruiting, consent, item
 validation and interpretation are `[HUMAN-REQUIRED]`.
 
 ## 1. Question

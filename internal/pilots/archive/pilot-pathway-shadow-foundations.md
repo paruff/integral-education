@@ -18,7 +18,7 @@ This pathway introduces learners to shadow literacy — the ability to recognize
 
 Safety tier: **Tier 1** (self-paced, no facilitator required; Tier 2 facilitator available for escalation only).
 
-Related backlog issue: E5-2. Related safety standard: [Shadowwork Safety Standard](../safety/shadowwork-safety-standard).
+Related backlog issue: E5-2. Related safety standard: [Shadowwork Safety Standard](../../safety/shadowwork-safety-standard).
 
 ## Mandatory Safety Conditions
 
@@ -446,7 +446,7 @@ Every session in this pathway follows this sequence:
 
 ## Evidence and Citations
 
-Evidence quality tiers follow the definitions in the [Evidence Vetting Checklist](../quality/evidence-vetting-checklist): Tier 1 = RCT or meta-analysis; Tier 2 = strong observational or systematic review; Tier 3 = theoretical or expert consensus.
+Evidence quality tiers follow the definitions in the [Evidence Vetting Checklist](../../quality/evidence-vetting-checklist): Tier 1 = RCT or meta-analysis; Tier 2 = strong observational or systematic review; Tier 3 = theoretical or expert consensus.
 
 | Claim | Source | Evidence Quality Tier | Caveat |
 |---|---|---|---|

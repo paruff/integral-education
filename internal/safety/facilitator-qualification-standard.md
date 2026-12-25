@@ -220,7 +220,7 @@ Before this standard is considered authoritative:
 |---|---|
 | [Shadowwork Safety Standard](shadowwork-safety-standard) | Defines the tier model, stop rules, and grounding protocols this standard enforces |
 | [RACI Matrix](../implementation/raci) | Assigns ownership of Safety Lead, Clinical Advisor, and Pilot Coordinator roles |
-| [Pilot Runbook](../pilots/pilot-runbook-20-40) | References this standard for facilitator readiness requirements in session operations checklist |
+| [Pilot Runbook](../pilots/archive/pilot-runbook-20-40) | References this standard for facilitator readiness requirements in session operations checklist |
 | [Instructional Design Protocol](../quality/instructional-design-protocol) | Governs content quality; this standard governs delivery safety |
 
 ---

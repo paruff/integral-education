@@ -11,7 +11,7 @@ import { useState } from 'react';
 import MixedReview from '@site/src/components/MixedReview';
 import { MAIN_SITE_ID, readLearnerData } from '@site/src/utils/learnerData';
 import { useDocsVersion } from '@docusaurus/plugin-content-docs/client';
-import { moduleTitle } from '@site/src/utils/moduleTitle';
+import { moduleTitle, withModuleTitles } from '@site/src/utils/moduleTitle';
 import { computeMetrics, buildExport } from '@site/src/utils/metrics';
 import pathways from '@site/src/data/pathways.json';
 
@@ -228,12 +228,12 @@ export function ProgressDashboard() {
       <div className="margin-top--lg">
         <h3>Your stored data</h3>
         <p style={{ fontSize: '0.9rem' }}>
-          Everything below lives only in this browser: module progress, your review schedule and your reflections. Nothing is sent to a server.
+          Everything below lives only in this browser: module progress, your review schedule and your reflections. Nothing is sent to a server. Modules are listed by title; this browser stores a short id for each one.
         </p>
         <details onToggle={(e) => e.currentTarget.open && setStoredData(readLearnerData(localStorage, siteId))}>
           <summary>View my stored data</summary>
           <pre style={{ maxHeight: '20rem', overflow: 'auto', fontSize: '0.8rem' }}>
-            {JSON.stringify(storedData ?? {}, null, 2)}
+            {JSON.stringify(withModuleTitles(storedData ?? {}, docs), null, 2)}
           </pre>
         </details>
         <button

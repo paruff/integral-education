@@ -9,7 +9,7 @@
 > [planning audit](../audits/2026-11-13-planning-audit.md) applied: goals,
 > the next release, the owner's queue, a Spec column, P7 moved to Later,
 > closed phases moved to [archive/plan-2026-10.md](archive/plan-2026-10.md).
-> The 2026-11-13 revision awaits the Plan gate)
+> The 2026-11-13 revision was approved 2026-12-25)
 > **Implements:** [specification.md](specification.md), which serves
 > [intent.md](intent.md). **How:** [design.md](design.md).
 >
@@ -82,12 +82,12 @@ Every open step that needs the Product Owner, in the order to do them.
 | --- | --- | --- | --- | --- |
 | 1 | Devtools check on a normal visit; is the GoatCounter export enough | P10-01a | [#586](https://github.com/paruff/integral-education/issues/586) | now |
 | 2 | Fill the Baseline column in `docs/METRICS.md` | P10-04a | [#669](https://github.com/paruff/integral-education/issues/669) | 2026-11-30 |
-| 3 | Confirm the go / revise / stop rule in `docs/METRICS.md` | P9-06 | [#529](https://github.com/paruff/integral-education/issues/529) | 2026-11-30 |
+| 3 | Confirm the go / revise / stop rule in `docs/METRICS.md` | P9-06 | [#529](https://github.com/paruff/integral-education/issues/529) | done 2026-12-25 |
 | 4 | Three audience readers; the site's name | P9-05 | [#528](https://github.com/paruff/integral-education/issues/528) | before 2026-12-16 if possible |
 | 5 | Citation check, at least 69 tags, in batches | P3-03 | [#519](https://github.com/paruff/integral-education/issues/519) | alongside |
 | 6 | Re-check the numbers in the protocol §7 citations | P3-04 | [#666](https://github.com/paruff/integral-education/issues/666) | alongside |
 | 7 | Choose a replacement for the dead support-resource link | none (nightly alert) | [#658](https://github.com/paruff/integral-education/issues/658) | alongside |
-| 8 | Gates: approve or return `design.md` (still Draft) and the 2026-11-13 revisions of intent, spec and plan | — | [review.md](review.md) | with this PR |
+| 8 | Gates: approve or return `design.md` (still Draft) and the 2026-11-13 revisions of intent, spec and plan | — | [review.md](review.md) | done 2026-12-25 |
 | 9 | Decide the stage sites | P9-06 | [#529](https://github.com/paruff/integral-education/issues/529) | 2026-12-16 |
 | 10 | Consent wording, recruitment route, form tool; then validate 28 items; then run the study | P5-01, P5-02, P5-03 | [#530](https://github.com/paruff/integral-education/issues/530), [#531](https://github.com/paruff/integral-education/issues/531), [#628](https://github.com/paruff/integral-education/issues/628) | after 2026-12-16 |
 

@@ -1,7 +1,7 @@
 # Product Specification
 
 > **Status:** Accepted by the Product Owner (@paruff), 2026-10-18 (PR #560)
-> **Revised:** 2026-11-13 (awaits the Spec gate, [review.md](review.md)).
+> **Revised:** 2026-11-13 (approved 2026-12-25, [review.md](review.md)).
 > Planning audit: FR-19 target and acceptance match what was built, NFR-07
 > added for stage names, stale counts corrected, one statistic flagged.
 > **Revised:** 2026-10-18. Added visuals (FR-16), stage-specific language

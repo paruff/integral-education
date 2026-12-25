@@ -4,7 +4,7 @@
 > ([review.md](review.md))
 > **Owner:** @paruff
 > **Date:** 2026-10-02 (revised 2026-11-13: counts dated, baseline signal
-> corrected; the revision awaits the Intent gate)
+> corrected; the revision was approved 2026-12-25)
 > **Relationship:** mission and scope come from
 > `internal/implementation/product-charter.md`. This file states the learning
 > direction that `specification.md` and `plan.md` must serve.

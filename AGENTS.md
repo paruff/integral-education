@@ -15,9 +15,8 @@
   manual GitHub Pages publish, no repo/CI config changes outside a PR (see gitops skill).
 
 ## Project Identity
-- Integral Education Platform (AQAL docs/site). Stack: Docusaurus v3, MD/MDX, React, GHA.
-- Git hooks: lefthook (`lefthook.yml`) only — no husky. Pre-commit runs build,
-  no-h1-in-body, no-placeholders, frontmatter-format, no-merge-conflicts.
+- Integral Education Platform (AQAL docs/site).
+- Git hooks: lefthook (`lefthook.yml`) only — no husky.
   No `prepare` script; run `npx lefthook install` after clone.
 
 ## On-Demand Skills

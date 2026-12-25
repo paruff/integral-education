@@ -110,12 +110,17 @@ QuickStart?" (yes / no / unsure, plus a free-text reason).
   with n < 5.
 - Self-report reported in its own table with a clear label.
 - Mis-placement: share answering "no" to the right-QuickStart question.
-- Dropout reported at every step; analyse completers and intention-to-treat.
+- Completers are learners who report finishing the QuickStart and take the
+  delayed test. Intention-to-treat covers everyone who took the pre-test.
+  Report both.
+- Report dropout at the steps the study can see: took the pre-test, reported
+  finishing, took the delayed test.
 
 ## 8. Reporting Rules
 
 - Label the report **preliminary**. One study of this size supports no
-  efficacy claim; state limits (self-selection, no control, small n).
+  efficacy claim; state limits (self-selection, no control, small n, and
+  completion that is self-reported: skipped modules are not detected).
 - Never present self-report as evidence of learning.
 - Record deviations from this protocol in the report (P5-03, absorbs #21).
 

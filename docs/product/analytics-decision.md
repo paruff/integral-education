@@ -141,8 +141,15 @@ LimeSurvey then [locks most of them](https://www.limesurvey.org/manual/Notificat
 **Open, to settle before any learner uses the form:**
 
 - Hosting country (chosen by the Product Owner).
+- The plan. The free plan does not fit: it allows
+  [25 responses a month](https://www.limesurvey.org/manual/The_free_plan) across all surveys, and three forms for 20–40
+  people means up to 60–120. At the limit a free site
+  [locks](https://www.limesurvey.org/manual/How_responses_are_counted_and_what_happens_at_your_limit), so answers can't be exported and surveys can't be opened,
+  which could block a deletion request. It also doesn't allow
+  [external links](https://www.limesurvey.org/manual/The_free_plan) in survey texts on sites created from January 2026.
 - Consent wording that tells learners dates and times are recorded.
-- How long LimeSurvey keeps deleted responses and backups, and whether the
-  free plan's limits fit the study: both UNVERIFIED.
+- How long LimeSurvey keeps backups of deleted responses: UNVERIFIED. Its manual
+  says backups are [made daily, encrypted and kept in the hosting country](https://www.limesurvey.org/manual/Where_your_survey_data_is_stored_and_how_it_is_protected),
+  but not for how long.
 - A devtools check of cookies and storage on the live form, and a test
   response submitted, exported and deleted.

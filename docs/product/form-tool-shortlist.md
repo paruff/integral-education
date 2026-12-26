@@ -47,7 +47,7 @@ They are not yet written into `analytics-decision.md` or the [study protocol](ht
 
 | Tool | Published price |
 |---|---|
-| **LimeSurvey Cloud** | [Free sign-up; Basic is €34 a month](https://www.limesurvey.org/pricing) for 1,000 responses a month. Free-plan limits: UNVERIFIED |
+| **LimeSurvey Cloud** | [Free sign-up; Basic is €34 a month](https://www.limesurvey.org/pricing) for 1,000 responses a month. The free plan allows [25 responses a month](https://www.limesurvey.org/manual/The_free_plan) across all surveys (checked 2026-12-26) |
 | **Tally** | [Free, with unlimited submissions](https://tally.so/pricing) under fair use. Automatic deletion needs the Business plan |
 | **CryptPad** | Free-account price and limits: UNVERIFIED. [Guests can respond](https://docs.cryptpad.org/en/user_guide/apps/form.html) without an account |
 | **Formbricks Cloud** | UNVERIFIED: one page describes a [free Cloud plan](https://formbricks.com/open-source-form-builder), while the [pricing page](https://formbricks.com/pricing) lists only a free self-hosted edition and custom-priced plans |

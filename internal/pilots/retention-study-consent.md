@@ -16,7 +16,7 @@ Replace `[YOUR NAME]`, `[CONTACT]`, `[MINUTES]`, `[COUNTRY]`, `[BACKUP PERIOD]`,
 
 **You're invited to take part in a small study.** We want to know how much people remember from a free online learning path, at least a week after they finish it. Please read this first, and ask [CONTACT] anything you like.
 
-**Who can take part.** Adults aged 18 or over. You don't need any background.
+**Who can take part.** Adults aged 18 or over who live in the United States. You don't need any background.
 
 **What you'll do**
 
@@ -41,7 +41,7 @@ Replace `[YOUR NAME]`, `[CONTACT]`, `[MINUTES]`, `[COUNTRY]`, `[BACKUP PERIOD]`,
 
 **What we ask you to leave out.** Please don't put your name, email address or anything else that identifies you, or anyone else, in a form.
 
-**Your contact details.** [YOUR NAME] keeps your contact details and your code in a separate private list. We use it only to send your reminder and to find your answers if you ask us to delete them. This means your answers are kept confidential, but they are not fully anonymous while that list exists.
+**Your contact details.** [YOUR NAME] keeps your contact details and your code in a separate encrypted file on their own computer. We use it only to send your reminder and to find your answers if you ask us to delete them. This means your answers are kept confidential, but they are not fully anonymous while that file exists.
 
 **Where your answers are kept.** The forms run on LimeSurvey, an online survey service, on servers in [COUNTRY]. It uses only the cookies needed to run the form. We have turned off its options to save your IP address, the page you came from and the time you spend on each page.
 
@@ -60,6 +60,7 @@ Replace `[YOUR NAME]`, `[CONTACT]`, `[MINUTES]`, `[COUNTRY]`, `[BACKUP PERIOD]`,
 Every box starts unticked. Someone who doesn't tick all the boxes can't continue to the quiz.
 
 - [ ] I am 18 or over.
+- [ ] I live in the United States.
 - [ ] I have read the information sheet and had the chance to ask questions.
 - [ ] I understand that taking part is my choice, and that I can stop at any time without giving a reason.
 - [ ] I understand that my answers and the date and time of each form are recorded under a code, and that my contact details are kept separately.
@@ -81,11 +82,20 @@ Send it only after the deletion is done. If the request comes after [WITHDRAWAL 
 
 ## 5. To settle before approval
 
-- [ ] **Backup period.** How long LimeSurvey keeps deleted responses is UNVERIFIED. Ask LimeSurvey; don't fill `[BACKUP PERIOD]` with a guess.
-- [ ] **Withdrawal and deletion dates.** The Product Owner kept the withdrawal cut-off on 2026-12-25, and the protocol (§4) now includes it. Still to do: set `[WITHDRAWAL DATE]` after the last expected delayed test, and `[DELETION DATE]` on or after it.
-- [ ] **Consent record.** The ticks are stored with the code in LimeSurvey, so no name or signature is collected. Confirm that is enough.
-- [ ] **Legal and ethics review.** Decide whether the study needs an ethics review, and whether the privacy law where participants live requires more, such as a legal basis or a complaints contact.
-- [ ] **Contact details.** Confirm who holds the contact list and where.
+**Settled by the Product Owner, 2026-12-26** ([decisions](https://github.com/paruff/integral-education/issues/530#issuecomment-8089073949)):
+
+- [x] **Participants.** Adults living in the United States only.
+- [x] **Withdrawal and deletion dates.** `[WITHDRAWAL DATE]` is 25 weeks after the last person joins: 20 for the path, 1 before the second quiz and 4 spare. `[DELETION DATE]` is 12 weeks after that. Work out both calendar dates before recruiting, and let no one join after the date they are based on.
+- [x] **Consent record.** The ticks stored with the code are enough. Keep a dated copy of the exact sheet used.
+- [x] **Contact details.** The Product Owner holds the list in an encrypted file on their own computer, not synced to a cloud service.
+
+**Still open. No one is recruited until all of these are done:**
+
+- [ ] **Ethics review.** The Product Owner will get outside advice on whether the study needs one.
+- [ ] **State privacy law.** Check whether the law in participants' states requires more in this sheet.
+- [ ] **LimeSurvey plan and country.** The free plan does not fit a study of 20–40 people (see `docs/product/analytics-decision.md` § Study test form). Choose the plan, then fill `[COUNTRY]`.
+- [ ] **Backup period.** How long LimeSurvey keeps backups of deleted responses is UNVERIFIED. Ask LimeSurvey; don't fill `[BACKUP PERIOD]` with a guess.
 - [ ] **Test run.** Time both quizzes to fill `[MINUTES]`, and check that the live form's settings match what the sheet promises.
+- [ ] **Names and contact.** Fill `[YOUR NAME]` and `[CONTACT]`.
 
 Approved by: ______________________  Date: ________

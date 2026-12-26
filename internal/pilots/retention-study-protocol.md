@@ -55,14 +55,15 @@ headline analysis and kept in a sensitivity analysis.
 
 ## 4. Participants and Safety
 
-- Adults 18+, recruited by a human. No clinical claims; this is not therapy.
+- Adults 18+ living in the United States, recruited by a human. No clinical claims; this is not therapy.
 - Exclude the shadow-work QuickStart from this study (self-paced shadow work
   needs the stop rules and screening in the safety skill; run it only after
   `safety-review` signs off).
 - Participation is voluntary and withdrawable at any time.
 - Data is deleted on request up to a withdrawal cut-off date, stated in the
-  consent sheet. Set it before recruiting, after the last expected delayed
-  test, and start the analysis only once it has passed. For a later request,
+  consent sheet: 25 weeks after the last person joins. Work out the calendar
+  date before recruiting, and start the analysis only once it has passed.
+  Individual answers and the contact list are deleted 12 weeks after it. For a later request,
   delete whatever individual data is still held; group results already
   calculated stay.
 - Draft consent wording is in `retention-study-consent.md`. No one is
@@ -95,9 +96,12 @@ QuickStart?" (yes / no / unsure, plus a free-text reason).
   delayed test can be paired. The forms never ask for a name or email.
 - The form tool records the date and time of each response, to help check the
   7-day gap. The consent wording must say so.
-- The Product Owner keeps the list matching contact details to codes, outside
-  the form tool and the repository. It is used only to send the day-7
+- The Product Owner keeps the list matching contact details to codes in an
+  encrypted file on their own computer, not synced to a cloud service, and
+  outside the form tool and the repository. It is used only to send the day-7
   reminder and to find a learner's records when they withdraw.
+- The consent record is the ticked boxes stored with the participant code, plus
+  a dated copy of the exact consent sheet used.
 - On withdrawal, delete the learner's records from the form tool and from
   every exported copy, then their entry in the contact list.
 - Store data outside the repository. Publish only aggregates.

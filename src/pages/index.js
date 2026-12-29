@@ -12,13 +12,13 @@ function HomepageHeader() {
         <h1 className="hero__title">Develop yourself across mind, body, and relationships</h1>
         <p className="hero__subtitle">
           Build practical skills for thinking clearly, relating better, and acting with purpose.
-          Designed for curious adults, coaches, educators, and teams.
+          Designed for curious adults learning at their own pace.
         </p>
         <p className={styles.rigorSignal}>
-          Built on peer-reviewed developmental psychology — Kegan, Cook-Greuter, Kohlberg — with every claim tiered by evidence quality, not just integral theory retold.
+          Organized with developmental models, including AQAL and stage models, as a lens, not as proven fact. Citations carry an evidence tier, and checking them against their sources is not finished.
         </p>
         <p className={styles.rigorSignal}>
-          We hold ourselves to the same evidence standard: <Link to="/docs/about/what-this-platform-does">what this platform can and cannot do</Link>, grounded in population-level developmental research.
+          Before you start, read <Link to="/docs/about/what-this-platform-does">what this platform can and cannot do</Link>.
         </p>
         <div className={styles.buttons}>
           <Link
@@ -81,7 +81,7 @@ export default function Home() {
           </div>
         </section>
         <p className={styles.scaleStat}>
-          75 modules · 7 developmental lines · Evidence-tiered citations throughout
+          77 modules · 7 developmental lines · Evidence tiers shown on citations
         </p>
         <section className="container homepage-section">
           <h2>🧭 QuickStarts</h2>
@@ -130,7 +130,7 @@ export default function Home() {
               <p>Focus area: Attention and present-moment awareness.</p>
               <div className="homepage-card-meta-row">
                 <span className="homepage-level-badge">Beginner</span>
-                <span className="homepage-card-meta">Read time: 8 min</span>
+                <span className="homepage-card-meta">Read 10 min · practice 15 min</span>
               </div>
               <Link className="homepage-card-cta" to="/docs/modules/mindfulness-basics">
                 Open module →
@@ -140,8 +140,8 @@ export default function Home() {
               <h3>Emotional Granularity</h3>
               <p>Focus area: Naming emotions with nuance to improve regulation.</p>
               <div className="homepage-card-meta-row">
-                <span className="homepage-level-badge">Intermediate</span>
-                <span className="homepage-card-meta">Read time: 10 min</span>
+                <span className="homepage-level-badge">Beginner</span>
+                <span className="homepage-card-meta">Read 15 min · practice 20 min</span>
               </div>
               <Link className="homepage-card-cta" to="/docs/modules/emotional-granularity">
                 Open module →
@@ -149,10 +149,10 @@ export default function Home() {
             </article>
             <article className="homepage-card">
               <h3>Orientation: Values, Belonging, and Structure</h3>
-              <p>Understand your current developmental stage with dignity — grounded in Kegan, Cook-Greuter, and Fowler, not just typology.</p>
+              <p>Name the strengths in how you live now, drawing on Kegan, Cook-Greuter and Fowler as a lens, not a verdict.</p>
               <div className="homepage-card-meta-row">
                 <span className="homepage-level-badge">Beginner</span>
-                <span className="homepage-card-meta">Read time: 8 min</span>
+                <span className="homepage-card-meta">Read 8 min · practice 15–20 min</span>
               </div>
               <Link className="homepage-card-cta" to="/docs/modules/amber-mythic-orientation">
                 Open module →

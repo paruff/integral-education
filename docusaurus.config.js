@@ -129,15 +129,6 @@ const config = {
               },
             ],
           },
-          {
-            title: 'Contributors',
-            items: [
-              {
-                label: 'Facilitator & contributor docs',
-                to: '/internal/implementation/product-charter',
-              },
-            ],
-          },
         ],
         copyright: `Copyright © ${new Date().getFullYear()} Integral Education Platform. Built with Docusaurus.<br/>${analytics.privacyNote}`,
       },

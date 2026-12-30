@@ -71,3 +71,4 @@ Append new rows at the bottom. Scope is `product` or a feature slug.
 | 2026-12-29 | product | Plan | [plan.md](plan.md): row P13-01 added, claims and page fixes as an exception to the current goal | Pending | @paruff | the PR adding this row |
 | 2026-12-30 | product | Plan | [plan.md](plan.md) and [METRICS.md](../METRICS.md): three stage sites, one at a time; after an inconclusive P9-06 the next may be drafted, published only after a reader pass (P9-08) | Pending | @paruff | the PR adding this row |
 | 2026-12-30 | product | Spec | [specification.md](specification.md): flagged concern 4 reworded to match (P9-08) | Pending | @paruff | the PR adding this row |
+| 2026-12-30 | product | Plan | [plan.md](plan.md): goals G9 to G11, § Stages, rows P14 and P7 pulled from Later, owner's queue updated (#708) | Pending | @paruff | the PR adding this row |

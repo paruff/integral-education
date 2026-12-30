@@ -34,9 +34,30 @@ PR opened → ci-quality.yml (build + validate) → human/CODEOWNERS review
   this keeps `git revert` safe and reconciliation diffs legible.
 
 ## Known Gap (flag, don't silently fix)
-- `main` currently has no branch protection rule (confirmed via
-  `gh api repos/<owner>/<repo>/branches/main/protection` → 404). This means
-  direct pushes and force-pushes are technically possible even though this
-  skill says not to do them. Enabling protection (required PR reviews,
-  required status checks, block force-push) is a repo-settings change with
-  real blast radius — surface it to a human, don't toggle it unasked.
+`main` is protected by two active repository rulesets (read 2026-12-30; re-read
+before relying on this):
+
+| Ruleset | Rules on `main` | Bypass |
+|---|---|---|
+| `main-1` | No deletion, no non-fast-forward, required check `Gitleaks` | None |
+| `main-2` | Required checks `Build And Validate`, `Protocol Guardrails`, `CodeQL`, `NPM Audit`, `Dependency Review`; pull request with 1 approving review; `require_extra_approval_for_unattributed_changes` on | Repository admin role, always |
+
+**The gap:** an admin, or anything using an admin's token, can bypass all of
+`main-2`: push to `main` without a PR, or merge without the review or those
+five checks. `main-1` still applies. A PR author can't approve their own PR, so
+a PR opened under an admin's account needs someone else's approval or this
+bypass. The bypass does not relax the Non-Negotiables above: agents don't use
+it, and a human merges.
+
+Not required by either ruleset: a branch up to date with `main`, a code owner
+review, a new approval after later pushes, or resolved review threads.
+
+Check the rules with:
+```
+gh api repos/paruff/integral-education/rules/branches/main   # rules in force; no bypass list
+gh api repos/paruff/integral-education/rulesets              # ruleset ids
+gh api repos/paruff/integral-education/rulesets/<id>         # one ruleset, with bypass_actors
+```
+`branches/main/protection` reports classic branch protection, not rulesets.
+Changing a ruleset is a repo-settings change: surface it to a human, don't
+toggle it unasked.

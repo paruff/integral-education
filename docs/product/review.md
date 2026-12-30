@@ -72,3 +72,4 @@ Append new rows at the bottom. Scope is `product` or a feature slug.
 | 2026-12-30 | product | Plan | [plan.md](plan.md) and [METRICS.md](../METRICS.md): three stage sites, one at a time; after an inconclusive P9-06 the next may be drafted, published only after a reader pass (P9-08) | Pending | @paruff | the PR adding this row |
 | 2026-12-30 | product | Spec | [specification.md](specification.md): flagged concern 4 reworded to match (P9-08) | Pending | @paruff | the PR adding this row |
 | 2026-12-30 | product | Plan | [plan.md](plan.md): goals G9 to G11, § Stages, rows P14 and P7 pulled from Later, owner's queue updated (#708) | Pending | @paruff | the PR adding this row |
+| 2026-12-30 | product | Plan | [plan.md](plan.md): row P11-13 added, the `domutils` advisories that P11-11 could not clear (#751) | Pending | @paruff | the PR adding this row |

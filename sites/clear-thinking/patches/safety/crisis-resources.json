@@ -1,0 +1,22 @@
+[
+  {
+    "replace": "description: If you're experiencing a mental health crisis, these resources are available now, 24/7.",
+    "with": "description: Where to find help if you are in a mental health crisis."
+  },
+  {
+    "replace": "these resources are available now, 24/7. You are not alone. Support is available.",
+    "with": "help is available now. You are not alone."
+  },
+  {
+    "replace": "— free, confidential support by country",
+    "with": "— free helplines, listed by country"
+  },
+  {
+    "replace": "- **International Association for Suicide Prevention:** [iasp.info/resources/Crisis_Centres](https://www.iasp.info/resources/Crisis_Centres)\n",
+    "with": ""
+  },
+  {
+    "replace": "The Integral Education Platform is an educational resource",
+    "with": "This site is an educational resource"
+  }
+]

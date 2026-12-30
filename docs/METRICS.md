@@ -69,4 +69,5 @@ are judgment values with no research source. Both measures are proxies
 
 | Date | Reader finding or copy change | Applied |
 | --- | --- | --- |
+| 2026-12-30 | Crisis help link added to Clear Thinking (P14-04, #741): a top-bar link, a footer link and one page. An owner-approved exception to the freeze; overrides unchanged. It falls inside the comparison window | On merge (add the merge date) |
 | 2026-12-29 | Main-site claims and page errors fixed on the home, about and modules pages (P13-01). Clear Thinking overrides unchanged. This may change who reaches the main-site path | 2026-12-30 |

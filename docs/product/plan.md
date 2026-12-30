@@ -153,6 +153,16 @@ Design: [§9 Metrics and analytics](design.md#9-metrics-and-analytics).
 | [P10-04](https://github.com/paruff/integral-education/issues/535) | FR-19 | Add a learning-metrics section to `docs/METRICS.md` and the monthly ritual in the `metrics` skill; record the baseline | `docs/METRICS.md`, `.agents/skills/metrics/SKILL.md` | Baseline recorded | P10-01a, P10-02 |
 | [P10-04a](https://github.com/paruff/integral-education/issues/669) | FR-19 | `[HUMAN-REQUIRED]` Record the values. P10-04 (#535) was closed with the structure only: `docs/METRICS.md` has no baseline values. Fill the Baseline column with values and dates from GoatCounter. Learners are not asked for exports. Leave "not measured" where no source exists yet | `docs/METRICS.md` | Every row of the learning-metrics table has a dated value or "not measured" with the reason; done by 2026-11-30 | P10-01a |
 
+## P11 — Deterministic build and CI (follow-up)
+
+Design: [§10 Deterministic build and CI](design.md#10-deterministic-build-and-ci).
+The closed P11 rows are in the archive. This row was requested by the owner on
+2026-12-29 and is not part of G4.
+
+| ID | Spec | Task | Files | Proof | Depends |
+| --- | --- | --- | --- | --- | --- |
+| [P11-10](https://github.com/paruff/integral-education/issues/727) | NFR-03 | Raise the `overrides` pins that hold releases with published advisories: `brace-expansion` 1.1.22, `fast-uri` 3.1.9, `serialize-javascript` 7.1.7. Advisories in `domutils`, `parse5`, `css-what` and `uuid` stay: their fixes are major versions | `package.json`, `package-lock.json` | `npm audit` reports nothing for the three packages; CI build and tests pass | — |
+
 ## P12 — Stage nomenclature
 
 Design: [§8 Stage nomenclature](design.md#8-stage-nomenclature). Goal: G8 (#665; was listed under G6, #555).

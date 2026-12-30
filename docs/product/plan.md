@@ -194,13 +194,15 @@ Design: [§9 Metrics and analytics](design.md#9-metrics-and-analytics).
 Design: [§10 Deterministic build and CI](design.md#10-deterministic-build-and-ci).
 The closed P11 rows are in the archive. P11-10 was requested by the owner on
 2026-12-29; P11-11 and P11-12 record what `npm audit` still reported on
-2026-12-30, after it. None of the three is part of a goal.
+2026-12-30, after it. P11-13, also requested by the owner on 2026-12-30, is
+what P11-11 could not clear. None of the four is part of a goal.
 
 | ID | Spec | Task | Files | Proof | Depends |
 | --- | --- | --- | --- | --- | --- |
 | [P11-10](https://github.com/paruff/integral-education/issues/727) | NFR-03 | Raise the `overrides` pins that hold releases with published advisories: `brace-expansion` 1.1.22, `fast-uri` 3.1.9, `serialize-javascript` 7.1.7. Advisories in `domutils`, `parse5`, `css-what` and `uuid` stay: their fixes are major versions | `package.json`, `package-lock.json` | `npm audit` reports nothing for the three packages; CI build and tests pass | — |
 | [P11-11](https://github.com/paruff/integral-education/issues/733) | NFR-03 | Add `overrides` for `domutils`, `parse5`, `css-what` and `uuid` (3 high advisories). The fixes are new major versions, resolved in a lockfile trial only: nothing was installed or built | `package.json`, `package-lock.json` | `npm run build`, `node scripts/build-sites.mjs --strict` and `npm test` pass in CI; search on the built site still returns results; any override that breaks the build is dropped, with the reason on the issue | — |
 | [P11-12](https://github.com/paruff/integral-education/issues/734) | NFR-03 | `html-minifier-terser` advisories (2 high): every version up to 8.0.0, the latest, is affected, so wait for a fixed release or record a decision to accept them | `package.json`, `package-lock.json`, [review.md](review.md) | `npm audit` reports nothing for it, or the Product Owner's decision is linked on the issue | A fixed release |
+| [P11-13](https://github.com/paruff/integral-education/issues/751) | NFR-03 | Clear the `domutils` advisories (2 high, 4 moderate) that P11-11 could not: `domutils` 4 breaks the build, because the installed `css-select` versions cannot use it. Wait for `cheerio` and `cheerio-select` releases that accept it | `package.json`, `package-lock.json` | `npm audit` reports nothing for `domutils`; `npm run build`, `node scripts/build-sites.mjs --strict` and `npm test` pass in CI; search on the built site still returns results | An upstream release |
 
 ## P12 — Stage nomenclature
 

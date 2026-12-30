@@ -49,7 +49,18 @@ are judgment values with no research source. Both measures are proxies
   and the switch rate is 25% or lower.
 - **Revise:** one of the two holds. **Stop:** neither holds.
 - **Extend:** if the minimum is not met, one extension to 2027-01-13. If
-  it is still not met, record "inconclusive" and build no further site.
+  it is still not met, record "inconclusive".
+- **If inconclusive** (changed 2026-12-30, plan P9-08; before: build no
+  further site): the Rational → Pluralistic site may be drafted. It is not
+  published until three readers from its audience pass it
+  (`internal/pilots/stage-language-cognitive-interview.md` §5). Sites are
+  built one at a time: the Pluralistic → Integral site is not started until
+  the second is published. Go, revise and stop are unchanged.
+- **Why, and what it gives up:** the change was made before the decision
+  date, when the last figures read (26 visits to all pages, 2026-12-25)
+  made "inconclusive" likely. A reader pass is weaker than the comparison:
+  it shows the text reads clearly to three people, not that a separate site
+  helps anyone learn or stay.
 - **Extended 2026-12-25:** 26 visits across all pages in the window
   (GoatCounter reports visits), so neither minimum was met. The window now
   ends 2027-01-13.
@@ -58,4 +69,4 @@ are judgment values with no research source. Both measures are proxies
 
 | Date | Reader finding or copy change | Applied |
 | --- | --- | --- |
-| 2026-12-29 | Main-site claims and page errors fixed on the home, about and modules pages (P13-01). Clear Thinking overrides unchanged. This may change who reaches the main-site path | On merge |
+| 2026-12-29 | Main-site claims and page errors fixed on the home, about and modules pages (P13-01). Clear Thinking overrides unchanged. This may change who reaches the main-site path | 2026-12-30 |

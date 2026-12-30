@@ -291,7 +291,9 @@ source and confirmed each claim in the evidence table above on 2026-10-18.
 4. **Stage targeting is a bet.** FR-17 and FR-18 have no direct evidence
    behind them, and they depend on self-placement (FR-03), which is
    unvalidated. Launch one stage site first and compare it with the main
-   site on FR-19 before building the others.
+   site on FR-19 before publishing the others. If that comparison is
+   inconclusive, the next site may be drafted and is published only after
+   audience readers pass it (plan P9-08).
 5. **Register versus honesty.** The vocabulary skill tells writers to avoid
    words like "evidence" for some audiences. FR-14 still applies: tiers
    are reworded, never dropped.

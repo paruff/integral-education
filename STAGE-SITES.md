@@ -11,14 +11,14 @@
 
 - **No forks.** Each audience gets its own site, built from this repo with the Docusaurus framework: one config per site in `sites/`, built with `docusaurus build --config <site>.config.js --out-dir build/<id>` into one Pages artifact (FR-18). Separate fork repos are not used.
 - **The same stage transitions the forks had**, one site each: Amber → Rational, Rational → Pluralistic, and Pluralistic → Integral.
-- **Order:** start with Amber → Rational, then Red/Magic.
+- **Order:** Amber → Rational, then Rational → Pluralistic, then Pluralistic → Integral, one at a time (changed 2026-12-30, plan P9-08; before: Amber → Rational, then Red/Magic).
 
 **Built so far:** `sites/clear-thinking.config.js` (Amber → Rational, working name and URL slug) with `scripts/build-sites.mjs` and `scripts/check-site-links.mjs`. Its pages are assembled by `scripts/prepare-site.mjs` from the shared docs listed in `sites/sites.json`, with any page rewritten for that audience in `sites/<id>/overrides/docs/` on top, so unchanged pages stay single-source. Each build also runs a vocabulary check (`scripts/check-site-vocabulary.mjs`) and the link check; their baselines can only shrink, and `--strict` (the launch gate) needs both at 0. It was published on 2026-10-21 (`published: true` in `sites/sites.json`, PR #619), before the audience readers, as a deliberate trial (`docs/product/review.md`).
 
 **Still open (owner to confirm):**
 
-- Where Red/Magic sits: its own site after the first, or elsewhere.
-- When Rational → Pluralistic and Pluralistic → Integral follow. The plan (P9-06) decides the other transitions after comparing the first site with the main site on FR-19 data.
+- Where Red/Magic sits: its own site, or elsewhere.
+- When Rational → Pluralistic and Pluralistic → Integral follow. The plan (P9-06) compares the first site with the main site on FR-19 data. If that is inconclusive, the next site may be drafted and is published only after audience readers pass it (P9-08).
 - The audience-facing name and URL slug of each site. `clear-thinking` is a working name that names no stage.
 
 The sections below describe the earlier fork model. Where they conflict with this decision, this decision wins.

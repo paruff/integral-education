@@ -88,7 +88,7 @@ issues. No due dates or release numbers are set for them.
 
 | Stage | Goal and milestone | Starts when | Agent work | Product Owner steps | Done when |
 | --- | --- | --- | --- | --- | --- |
-| 1 (now) | G4, `v0.3.0-alpha` | Running | P9-06 analysis; analytics check support. No Clear Thinking copy changes until the decision | Devtools check (#586), three readers (#528), decide (#529) | P9-06 recorded and `v0.3.0-alpha` cut |
+| 1 (now) | G4, `v0.3.0-alpha` | Running | P9-06 analysis; analytics check support. No Clear Thinking copy changes until the decision, except the help link (P14-04) | Devtools check (#586), three readers (#528), decide (#529) | P9-06 recorded and `v0.3.0-alpha` cut |
 | 2 | G9, `G9 · First week` | P9-06 recorded and readers reported | P14-01 to P14-04 | Name, safety review, reader check | P14-05 passes |
 | 3 | G5, `G5 · Learning proof` | Agent steps any time; recruiting after G9 | P5-01, P5-03 drafting and analysis | Ethics advice, consent, item validation, recruiting | Report committed, labelled preliminary |
 | 4 | G10, `G10 · Second stage site` | P9-06 says go, or is inconclusive (P9-08) | P7-04, P7-13, P7-03, P7-05 checks | Partner question, safety sign-off, three readers | Site published after a reader pass |
@@ -250,13 +250,15 @@ Design: [§5 Self-paced pathways](design.md#5-self-paced-pathways) and
 2026-12-29 product and marketing plan. The page changes are untested ideas:
 reader findings (P9-05) may change or drop them. Changes to
 `sites/clear-thinking/overrides/` wait for the P9-06 decision (copy freeze).
+P14-04 is the exception: it ships before the decision, with its merge date
+noted in `docs/METRICS.md`.
 
 | ID | Spec | Task | Files | Proof | Depends |
 | --- | --- | --- | --- | --- | --- |
 | [P14-01](https://github.com/paruff/integral-education/issues/738) | FR-17 | Front door and copy changes from the reader findings: who it is for, what you will be able to do, how long, free and private. Source or reword the belonging-and-wellbeing claim in `amber-mythic-orientation` (found 2026-12-29 with no supporting source) | `sites/clear-thinking/overrides/**`, `sites/clear-thinking/pages/index.js` | Each logged finding applied or declined with a reason; `build-sites.mjs --strict` passes | P9-05, P9-06 |
 | [P14-02](https://github.com/paruff/integral-education/issues/739) | FR-08, FR-13 | A first win: start after the four stage questions and test one real claim before the long reading (about 10 minutes is a target, not measured) | `src/pages/start.js`, `sites/clear-thinking/**` | `npm test` and the site builds pass | P9-05, P9-06 |
 | [P14-03](https://github.com/paruff/integral-education/issues/740) | FR-12, FR-14 | Lighter pages: evidence tables behind a "show sources" toggle; tiers stay visible in the text | `src/components/`, `sites/clear-thinking/overrides/**` | Toggle works by keyboard; `check-toolkit.mjs` and the site builds pass | P9-06 |
-| [P14-04](https://github.com/paruff/integral-education/issues/741) | — (intent § Constraints: safety) | A help link on Clear Thinking to crisis resources, which that site does not include; some modules touch grief and belonging. `[HUMAN-REQUIRED]` safety review | `sites/clear-thinking/**`, `sites/sites.json` | Review recorded; link works | P9-06 |
+| [P14-04](https://github.com/paruff/integral-education/issues/741) | — (intent § Constraints: safety) | A help link on Clear Thinking to crisis resources, which that site does not include; some modules touch grief and belonging. `[HUMAN-REQUIRED]` safety review | `sites/clear-thinking/**`, `sites/sites.json` | Review recorded; link works | — (does not wait for P9-06: owner exception, 2026-12-30) |
 | [P14-05](https://github.com/paruff/integral-education/issues/742) | FR-17 | `[HUMAN-REQUIRED]` Three new readers each say who it is for and finish the first recall check | [review.md](review.md) | Result recorded for all three | P14-01, P14-02, P14-03 |
 
 ## P7 — Further stage sites (G10)

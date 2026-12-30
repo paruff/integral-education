@@ -9,7 +9,8 @@
 > [planning audit](../audits/2026-11-13-planning-audit.md) applied: goals,
 > the next release, the owner's queue, a Spec column, P7 moved to Later,
 > closed phases moved to [archive/plan-2026-10.md](archive/plan-2026-10.md).
-> The 2026-11-13 revision was approved 2026-12-25)
+> The 2026-11-13 revision was approved 2026-12-25; 2026-12-30: goals G9 to
+> G11, the § Stages table and the owner's queue, #708)
 > **Implements:** [specification.md](specification.md), which serves
 > [intent.md](intent.md). **How:** [design.md](design.md).
 >
@@ -66,15 +67,43 @@ the current goal waits in its own phase or in [Later](#later-no-milestone).
 | G2 | Every module applies the toolkit, with visuals and evidence tiers | P3-03 worklist Result column complete; `check-toolkit.mjs` passes | P3, P8 | #551 | Open: P3-03, P3-04 |
 | G3 | Self-paced pathways supply the structure a teacher would | `check-quickstarts.mjs` 13/13 | P4 | #552 | Done 2026-10-19 |
 | G4 | One stage site, measured against the main site | P9-06 decision and its numbers in [review.md](review.md) | P9 | #553 | **Current.** Extended once; decision due 2027-01-13 |
-| G5 | We know whether learning works | Retention report committed (P5-03); values in `docs/METRICS.md` (P10-04a) | P5, P10 | #554 | Open. P5 starts after G4 |
+| G5 | We know whether learning works | Retention report committed (P5-03); values in `docs/METRICS.md` (P10-04a) | P5, P10 | #554 | Open. P5 starts after G4; recruiting after G9 (see § Stages) |
 | G6 | Content meets its own quality rules | Validator 77/77, warnings fail CI | P6 | #555 | Done 2026-10-21 |
 | G7 | Deterministic build | Deployed artifact is the tested artifact | P11 | #556 | Done 2026-10-21 |
 | G8 | One stage-name set everywhere | `check-stage-names.mjs` passes in CI (P12-04) | P12 | #665 | Open. P12-03 starts after G4 |
+| G9 | A new Clear Thinking learner gets through the first week | 3 of 3 new readers say who it is for and finish the first recall check (P14-05) | P14 | #735 | Open. Starts after G4 |
+| G10 | A second stage site (Rational → Pluralistic) that its readers understand | Three audience readers pass it (P7-15) | P7-03 to P7-05, P7-13, P7-15 | #736 | Open. After P9-06 says go or is inconclusive |
+| G11 | A third stage site (Pluralistic → Integral) | Three audience readers pass it; superiority check recorded (P7-06) | P7-14, P7-06 to P7-08 (Later) | #737 | Not started until G10's site is published |
 
 **Next release: `v0.3.0-alpha`** (milestone of the same name). It is cut when the P9-06 decision is recorded. It holds P10-01a,
 P10-04a, P9-06 and P12-02, plus what is under `[Unreleased]` in
 `CHANGELOG.md`. P3-03, P3-04 and the P9-05 readers run alongside but do not
 hold the release. P5 and P12-03 onward come after it.
+
+## Stages
+
+The order to work the open goals in, one goal session at a time. G5, G8, G9
+and G10 each have a GitHub milestone, so a session can filter to that goal's
+issues. No due dates or release numbers are set for them.
+
+| Stage | Goal and milestone | Starts when | Agent work | Product Owner steps | Done when |
+| --- | --- | --- | --- | --- | --- |
+| 1 (now) | G4, `v0.3.0-alpha` | Running | P9-06 analysis; analytics check support. No Clear Thinking copy changes until the decision | Devtools check (#586), three readers (#528), decide (#529) | P9-06 recorded and `v0.3.0-alpha` cut |
+| 2 | G9, `G9 · First week` | P9-06 recorded and readers reported | P14-01 to P14-04 | Name, safety review, reader check | P14-05 passes |
+| 3 | G5, `G5 · Learning proof` | Agent steps any time; recruiting after G9 | P5-01, P5-03 drafting and analysis | Ethics advice, consent, item validation, recruiting | Report committed, labelled preliminary |
+| 4 | G10, `G10 · Second stage site` | P9-06 says go, or is inconclusive (P9-08) | P7-04, P7-13, P7-03, P7-05 checks | Partner question, safety sign-off, three readers | Site published after a reader pass |
+| 5 | G11 | G10's site is published | Issues are written then | Superiority check, safety review, three readers | As G10 |
+
+G2 (the citation checks P3-03 and P3-04) runs alongside. G8 (`G8 · Stage
+names`) starts after G4, as before. If P9-06 says stop or revise, revisit
+the rows of stages 2 and 4 first.
+
+Placing G9 before study recruiting is from the 2026-12-29 product and
+marketing plan, a proposal until this file is merged with it. **Not
+decided:** whether G10 is drafted alongside G5 or after it; whether a path
+may ask for a practice partner; whether P12-03 should wait for the study to
+end so addresses don't move under participants; study length and the path's
+name.
 
 ## Owner's queue
 
@@ -83,16 +112,18 @@ Every open step that needs the Product Owner, in the order to do them.
 | # | Step | Row | Issue | By |
 | --- | --- | --- | --- | --- |
 | 1 | Devtools check on a normal visit; is the GoatCounter export enough | P10-01a | [#586](https://github.com/paruff/integral-education/issues/586) | now |
-| 2 | Fill the Baseline column in `docs/METRICS.md` | P10-04a | [#669](https://github.com/paruff/integral-education/issues/669) | 2026-11-30 |
-| 3 | Confirm the go / revise / stop rule in `docs/METRICS.md` | P9-06 | [#529](https://github.com/paruff/integral-education/issues/529) | done 2026-12-25 |
-| 4 | Three audience readers; the site's name | P9-05 | [#528](https://github.com/paruff/integral-education/issues/528) | before 2026-12-16 if possible |
-| 5 | Citation check, at least 69 tags, in batches | P3-03 | [#519](https://github.com/paruff/integral-education/issues/519) | alongside |
-| 6 | Re-check the numbers in the protocol §7 citations | P3-04 | [#666](https://github.com/paruff/integral-education/issues/666) | alongside |
-| 7 | Choose a replacement for the dead support-resource link | none (nightly alert) | [#658](https://github.com/paruff/integral-education/issues/658) | alongside |
-| 8 | Gates: approve or return `design.md` (still Draft) and the 2026-11-13 revisions of intent, spec and plan | — | [review.md](review.md) | done 2026-12-25 |
-| 9 | Decide the stage sites | P9-06 | [#529](https://github.com/paruff/integral-education/issues/529) | 2026-12-16 |
-| 10 | Consent wording, recruitment route, form tool; then validate 28 items; then run the study | P5-01, P5-02, P5-03 | [#530](https://github.com/paruff/integral-education/issues/530), [#531](https://github.com/paruff/integral-education/issues/531), [#628](https://github.com/paruff/integral-education/issues/628) | after 2026-12-16 |
-| 11 | Merge or return the three-site plan and the new inconclusive rule | P9-08 | [#731](https://github.com/paruff/integral-education/issues/731) | before 2027-01-13 |
+| 2 | Three audience readers; the site's name | P9-05 | [#528](https://github.com/paruff/integral-education/issues/528) | before 2027-01-13 if possible |
+| 3 | Ask for ethics advice on the retention study, if not yet sent (drafts are linked on the issue) | P5-01 | [#530](https://github.com/paruff/integral-education/issues/530) | now (proposed) |
+| 4 | Citation check, at least 69 tags, in batches | P3-03 | [#519](https://github.com/paruff/integral-education/issues/519) | alongside |
+| 5 | Re-check the numbers in the protocol §7 citations | P3-04 | [#666](https://github.com/paruff/integral-education/issues/666) | alongside |
+| 6 | Decide the stage sites | P9-06 | [#529](https://github.com/paruff/integral-education/issues/529) | 2027-01-13 |
+| 7 | Safety review of the help link; three new readers check the first week | P14-04, P14-05 | [#741](https://github.com/paruff/integral-education/issues/741), [#742](https://github.com/paruff/integral-education/issues/742) | during G9 |
+| 8 | Consent wording and recruitment route; then validate 28 items; then run the study | P5-01, P5-02, P5-03 | [#530](https://github.com/paruff/integral-education/issues/530), [#531](https://github.com/paruff/integral-education/issues/531), [#628](https://github.com/paruff/integral-education/issues/628) | after G9 (proposed) |
+| 9 | Decide whether a path may ask for one practice partner; name the second site's owners | P7-04 | [#743](https://github.com/paruff/integral-education/issues/743) | before G10 |
+| 10 | Decide whether G10 is drafted alongside the study or after it | — | [#736](https://github.com/paruff/integral-education/issues/736) | before G10 |
+
+Finished steps are removed from this table; [review.md](review.md) and the
+issues keep the record.
 
 ## Done phases
 
@@ -115,8 +146,9 @@ Design: [§4 Toolkit enforcement](design.md#4-toolkit-enforcement-in-every-modul
 
 Design: [§9 Metrics and analytics](design.md#9-metrics-and-analytics).
 
-The human steps of P5 start after the P9-06 decision (2026-12-16): one
-person recruits for one thing at a time. P5-01a, P5-01b and P5-01c are agent
+The human steps of P5 start after the P9-06 decision (2027-01-13): one
+person recruits for one thing at a time. Asking for ethics advice need not
+wait, and recruiting follows G9 (§ Stages). P5-01a, P5-01b and P5-01c are agent
 work and can be done before then.
 
 | ID | Spec | Task | Files | Proof | Depends |
@@ -124,7 +156,7 @@ work and can be done before then.
 | [P5-01a](https://github.com/paruff/integral-education/issues/667) | FR-15 | Archive the superseded facilitated files `pilot-runbook-20-40.md` and `pilot-pathway-*.md` to `internal/pilots/archive/`, and fix any link to them | `internal/pilots/archive/` (create), `sidebarsInternal.js` if it lists them | The three files are under `archive/`; `npm run build` passes | — |
 | [P5-01b](https://github.com/paruff/integral-education/issues/668) | FR-15, NFR-05 | Draft a test-form tool shortlist against the rules in [analytics-decision.md](analytics-decision.md) (a form tool is a new data processor), the way `analytics-tool-shortlist.md` did for analytics. The owner picks | `docs/product/form-tool-shortlist.md` (create) | Shortlist names what each tool stores, where, and for how long, with a link to each tool's own documentation for every claim | — |
 | [P5-01c](https://github.com/paruff/integral-education/issues/718) | FR-15, FR-17, FR-19 | Close the gaps left by dropping the study's progress measures (PR #717): define completers and the dropout steps, show module and pathway titles instead of ids on My Progress, and stop describing its export as shared in a study | `internal/pilots/retention-study-protocol.md`, `docs/my-progress.mdx`, `src/utils/{metrics,moduleTitle}.js`, `docs/METRICS.md`, `analytics-decision.md`, [design.md](design.md) §9 | `tests/module-title.test.mjs` and `tests/metrics.test.mjs` pass; row in [review.md](review.md) | — |
-| [P5-01](https://github.com/paruff/integral-education/issues/530) | FR-15 | Finish the self-paced study protocol: one QuickStart (`amber-to-rational`, the Clear Thinking QuickStart), delayed retention test at least 7 days after the last module, self-report kept separate (FR-15), single-arm paired analysis (a between-site comparison is a later analysis). The draft already covers design, measures, analysis and data handling. Remaining: `[HUMAN-REQUIRED]` consent wording, sample and recruitment route (target 20–40 adults), and the test-form tool. A form tool is a new data processor, so record it in [analytics-decision.md](analytics-decision.md) before use (shortlist: P5-01b). Archiving the facilitated files is P5-01a | `internal/pilots/retention-study-protocol.md` (modify), `analytics-decision.md` (modify) | Protocol review checklist (§9) ticked by the Product Owner; form tool recorded; row in [review.md](review.md) | P1-01, P5-01b, P9-06 |
+| [P5-01](https://github.com/paruff/integral-education/issues/530) | FR-15 | Finish the self-paced study protocol: one QuickStart (`amber-to-rational`, the Clear Thinking QuickStart), delayed retention test at least 7 days after the last module, self-report kept separate (FR-15), single-arm paired analysis (a between-site comparison is a later analysis). The draft already covers design, measures, analysis and data handling. Remaining: `[HUMAN-REQUIRED]` consent wording, sample and recruitment route (target 20–40 adults), and the test-form tool. A form tool is a new data processor, so record it in [analytics-decision.md](analytics-decision.md) before use (shortlist: P5-01b). Archiving the facilitated files is P5-01a. Protocol §2 still lets each learner choose a QuickStart; make it name `amber-to-rational`, as this row does | `internal/pilots/retention-study-protocol.md` (modify), `analytics-decision.md` (modify) | Protocol review checklist (§9) ticked by the Product Owner; form tool recorded; row in [review.md](review.md) | P1-01, P5-01b, P9-06 |
 | [P5-02](https://github.com/paruff/integral-education/issues/531) | FR-15 | Items are drafted (two sets of 14, two per module). Remaining: the Product Owner validates every item against the checklist in the file `[HUMAN-REQUIRED]` | `internal/pilots/retention-test-items.md` (modify: reviewer, date, changes) | All checklist boxes ticked; reviewer and date recorded in the file and a row in [review.md](review.md) | P5-01 |
 | [P5-03](https://github.com/paruff/integral-education/issues/628) | FR-15, FR-19 | Run the study and write the report. Effect size is the paired Cohen's d of delayed vs pre-test with a 95% interval (protocol §7), labelled preliminary, no efficacy claims from one study (absorbs issue #21). Replaces `pilot-revision-report-template.md`, which moves to `internal/pilots/archive/` | `internal/pilots/retention-study-report.md` (create) | Report committed with the protocol's §7 tables and §8 limits; aggregates only (n < 5 cells suppressed) | P5-02 |
 
@@ -208,6 +240,35 @@ merge date in `docs/METRICS.md`.
 | --- | --- | --- | --- | --- | --- |
 | [P13-01](https://github.com/paruff/integral-education/issues/729) | FR-14 | Match the home page and "What This Platform Can and Cannot Do" to the intent (frameworks are a lens; no unsourced population figures; no coaches, educators or teams as audience). Fix the unreadable level labels, the module count, levels and times on the home page, the fork wording on the Modules page and the footer link to the internal charter | `src/pages/index.js`, `docs/about/what-this-platform-does.md`, `src/css/custom.css`, `docusaurus.config.js`, `sidebars.js` | `npm test` and `npm run build` pass; labels readable in light and dark mode; `sites/clear-thinking/overrides/` unchanged | — |
 
+## P14 — First week on Clear Thinking (G9)
+
+Design: [§5 Self-paced pathways](design.md#5-self-paced-pathways) and
+[§7 Stage sites](design.md#7-stage-sites). These rows come from the
+2026-12-29 product and marketing plan. The page changes are untested ideas:
+reader findings (P9-05) may change or drop them. Changes to
+`sites/clear-thinking/overrides/` wait for the P9-06 decision (copy freeze).
+
+| ID | Spec | Task | Files | Proof | Depends |
+| --- | --- | --- | --- | --- | --- |
+| [P14-01](https://github.com/paruff/integral-education/issues/738) | FR-17 | Front door and copy changes from the reader findings: who it is for, what you will be able to do, how long, free and private. Source or reword the belonging-and-wellbeing claim in `amber-mythic-orientation` (found 2026-12-29 with no supporting source) | `sites/clear-thinking/overrides/**`, `sites/clear-thinking/pages/index.js` | Each logged finding applied or declined with a reason; `build-sites.mjs --strict` passes | P9-05, P9-06 |
+| [P14-02](https://github.com/paruff/integral-education/issues/739) | FR-08, FR-13 | A first win: start after the four stage questions and test one real claim before the long reading (about 10 minutes is a target, not measured) | `src/pages/start.js`, `sites/clear-thinking/**` | `npm test` and the site builds pass | P9-05, P9-06 |
+| [P14-03](https://github.com/paruff/integral-education/issues/740) | FR-12, FR-14 | Lighter pages: evidence tables behind a "show sources" toggle; tiers stay visible in the text | `src/components/`, `sites/clear-thinking/overrides/**` | Toggle works by keyboard; `check-toolkit.mjs` and the site builds pass | P9-06 |
+| [P14-04](https://github.com/paruff/integral-education/issues/741) | — (intent § Constraints: safety) | A help link on Clear Thinking to crisis resources, which that site does not include; some modules touch grief and belonging. `[HUMAN-REQUIRED]` safety review | `sites/clear-thinking/**`, `sites/sites.json` | Review recorded; link works | P9-06 |
+| [P14-05](https://github.com/paruff/integral-education/issues/742) | FR-17 | `[HUMAN-REQUIRED]` Three new readers each say who it is for and finish the first recall check | [review.md](review.md) | Result recorded for all three | P14-01, P14-02, P14-03 |
+
+## P7 — Further stage sites (G10)
+
+Design: [§7 Stage sites](design.md#7-stage-sites). Pulled from Later on
+2026-12-30. G10 is the Rational → Pluralistic site only.
+
+| ID | Spec | Task | Files | Proof | Depends |
+| --- | --- | --- | --- | --- | --- |
+| [P7-04](https://github.com/paruff/integral-education/issues/743) | FR-18 | Scope note, `sites/sites.json` entry (`published: false`), config and named owners [15–17, 22, 23: were fork charters, configs and RACI]. The scope note says what help from other people the path asks for, checked against [intent.md](intent.md) (learners work alone). `[HUMAN-REQUIRED]` partner decision and owners | `sites/**`, `STAGE-SITES.md` | All sites build in CI; decision recorded | P9-06 |
+| [P7-13](https://github.com/paruff/integral-education/issues/744) | FR-17, FR-18 | Draft the site's copy as per-site overrides; shared modules stay unchanged. Where Magic/Red content sits stays open (`STAGE-SITES.md`) | `sites/<id>/overrides/**` | Site builds; evidence tiers kept | P7-04 |
+| [P7-05](https://github.com/paruff/integral-education/issues/745) | FR-01 | Verify the emotional and interpersonal safety addendum on every module in the site's scope [18]. `[HUMAN-REQUIRED]` sign-off for Tier 2 modules | modules in scope | Addendum verified; sign-offs recorded | P9-06 |
+| [P7-03](https://github.com/paruff/integral-education/issues/746) | FR-06, FR-17 | Zero prohibited vocabulary in the site's learner-facing copy [14] | `sites/<id>/**` | `check-site-vocabulary.mjs --strict` passes | P7-13 |
+| [P7-15](https://github.com/paruff/integral-education/issues/747) | FR-17, FR-18 | `[HUMAN-REQUIRED]` Three audience readers pass the site, then publish (P9-08). Give the path's quiz result a `siteKey` in `src/pages/start.js` | `sites/sites.json`, `src/pages/start.js`, [review.md](review.md) | Three readers recorded; `build-sites.mjs --strict` passes | P7-03, P7-05 |
+
 ## Later (no milestone)
 
 Not started and not issued. A row gets an issue when it is pulled into a
@@ -220,17 +281,17 @@ backlog; that file wrote of forks, which P9-01 replaced with stage sites.
 | --- | --- | --- | --- |
 | P7-01 | FR-01, FR-14 | Create the Tier 2 `amber-shadow-moral-certainty` module [11] | Safety Lead sign-off (P1-03 names the reviewer) |
 | P7-02 | FR-17 | `[HUMAN-REQUIRED]` Stage-member review of `amber-shadow-moral-certainty` [13] | P7-01 |
-| P7-03 | FR-06, FR-17 | Zero prohibited vocabulary in each stage site's learner-facing copy [14]. For Clear Thinking this is `check-site-vocabulary.mjs --strict`; repeat per new site | P7-13 |
-| P7-04 | FR-18 | Scope note, `sites/sites.json` entry, config and named owners for each further stage site [15–17, 22, 23: were fork charters, configs and RACI]. The scope note says what help from other people the path asks for, checked against [intent.md](intent.md) (learners work alone). Give the path's quiz result a `siteKey` in `src/pages/start.js` when the site is published | P7-13 |
-| P7-05 | FR-01 | Verify the emotional and interpersonal safety addendum on every module in a new site's scope [18] | P7-13 |
-| P7-06 | FR-17 | `[HUMAN-REQUIRED]` Superiority check on every module of the Pluralistic → Integral site [24] | P7-13 |
-| P7-07 | FR-14 | Pre/trans note check on that site's modules touching non-ordinary states or somatic content [25] | P7-13 |
-| P7-08 | FR-01 | Bridge modules `late-green-disillusionment` and `meta-systemic-thinking`. A `healthy-hierarchy*` module exists: verify it, do not recreate it | P7-13 |
+| P7-06 | FR-17 | `[HUMAN-REQUIRED]` Superiority check on every module of the Pluralistic → Integral site [24] | P7-14 |
+| P7-07 | FR-14 | Pre/trans note check on that site's modules touching non-ordinary states or somatic content [25] | P7-14 |
+| P7-08 | FR-01 | Bridge modules for the Pluralistic → Integral site. `late-green-disillusionment` and `meta-systemic-thinking` do not exist under those names; check whether `late-green-emergence-signals` and `vision-logic-metasystematic-thinking` already cover them. A `healthy-hierarchy*` module exists: verify it, do not recreate it | P7-14 |
 | P7-09 | FR-01 | Verify `somatic-line-overview` against the 13-section standard [26]. Check `internal/quality/module-rubric-audit.md` first; this may already be done | — |
 | P7-10 | FR-01 | Archaic/Magic/Red somatic modules [27] | A decision on embodied (audio/movement) delivery |
 | P7-11 | FR-01 | Create `somatic-line-regulation-foundations` [28] | — |
 | P7-12 | FR-01 | Create `somatic-line-co-regulation` [29] | — |
-| P7-13 | FR-18 | Second and third stage sites (Rational → Pluralistic, then Pluralistic → Integral), one at a time, and where Magic/Red content sits (`STAGE-SITES.md`) | P9-06 says go, or is inconclusive (P9-08: draft, then publish after a reader pass) |
+| P7-14 | FR-18 | Third stage site, Pluralistic → Integral (was part of P7-13), with the same steps as G10 | The second site is published |
+| P14-06 | — | A way back: a calendar file of review dates, made in the browser | A requirement in [specification.md](specification.md) |
+| P14-07 | — | A way to be told what failed: one feedback link the learner chooses to use | A requirement, and the Product Owner's choice of address |
+| P14-08 | — | Link previews: Clear Thinking sets no preview image; the main site gives a relative image address (not tested on any service) | A requirement, or pulling it into a goal |
 
 ## Risks
 

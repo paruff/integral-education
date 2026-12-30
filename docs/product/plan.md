@@ -46,7 +46,9 @@ Sequencing:
    **concurrent**: both sites over the same 8 weeks (P9-06), with the first
    recorded values as the baseline (P10-04a). Stage-specific language and
    separate sites have no direct evidence, so one site is compared with the
-   main site before any other is built.
+   main site before any other is published. Three sites are planned, one at
+   a time: Amber → Rational, Rational → Pluralistic, Pluralistic → Integral
+   (P9-08, which also says what follows an inconclusive comparison).
 
 Each task below is one PR unless noted. **Proof** is what must be true to
 close it. **Spec** is the requirement in `specification.md` the task serves.
@@ -90,6 +92,7 @@ Every open step that needs the Product Owner, in the order to do them.
 | 8 | Gates: approve or return `design.md` (still Draft) and the 2026-11-13 revisions of intent, spec and plan | — | [review.md](review.md) | done 2026-12-25 |
 | 9 | Decide the stage sites | P9-06 | [#529](https://github.com/paruff/integral-education/issues/529) | 2026-12-16 |
 | 10 | Consent wording, recruitment route, form tool; then validate 28 items; then run the study | P5-01, P5-02, P5-03 | [#530](https://github.com/paruff/integral-education/issues/530), [#531](https://github.com/paruff/integral-education/issues/531), [#628](https://github.com/paruff/integral-education/issues/628) | after 2026-12-16 |
+| 11 | Merge or return the three-site plan and the new inconclusive rule | P9-08 | [#731](https://github.com/paruff/integral-education/issues/731) | before 2027-01-13 |
 
 ## Done phases
 
@@ -137,8 +140,9 @@ Design: [§7 Stage sites](design.md#7-stage-sites).
 | [P9-03](https://github.com/paruff/integral-education/issues/527) | FR-17 | Stage-language checks: add FR-17 rules (prior knowledge, relevance, tiers in register) to `developmental-vocabulary`; write a cognitive-interview script for audience readers | `.agents/skills/developmental-vocabulary/`, `internal/pilots/` | Skill and script reviewed by the Product Owner in the PR; the cognitive-interview script is `internal/pilots/stage-language-cognitive-interview.md` | — |
 | [P9-04](https://github.com/paruff/integral-education/issues/415) | FR-03, FR-18 | Neutral hub page on the main site: descriptive self-placement (FR-03) linking to stage sites, with a "choose again" route (absorbs #415) | `src/pages/` or `docs/` | Build passes; vocabulary check passes | P9-01 |
 | [P9-05](https://github.com/paruff/integral-education/issues/528) | FR-17, FR-18 | Clear Thinking (`amber-to-rational`) is built and published: per-site overrides, not neutral shared modules (decided in [stage-site-rewrite-plan.md](stage-site-rewrite-plan.md)), and the vocabulary baseline is `[]`. Remaining: the audience readers `[HUMAN-REQUIRED]` per `internal/pilots/stage-language-reader-kit.md` (3 per QuickStart), and the owner's naming call. Do not edit shared `docs/` modules. The site was published before the readers, as a deliberate trial, so that readers read the live site ([review.md](review.md), 2026-11-13). Copy changes from the readers go only in `sites/clear-thinking/overrides/`, are logged with their date in `docs/METRICS.md`, and are applied after the P9-06 decision (copy freeze) | `sites/clear-thinking/**` | `node scripts/check-site-vocabulary.mjs --strict` and `node scripts/build-sites.mjs --strict` pass; 3 readers recorded in [review.md](review.md) | P9-01a, P9-02, P9-03, P9-04, P10-02 |
-| [P9-06](https://github.com/paruff/integral-education/issues/529) | FR-19 | Compare the first site with the main site after 8 weeks, counting from its publication on 2026-10-21 (decision due 2026-12-16). The comparison is concurrent: there is no pre-launch baseline. This is an **engagement** decision, not a learning one. It uses only the completion proxy and the switch-rate proxy from `analytics-decision.md`, both labelled as proxies, for the `amber-to-rational` QuickStart on each site. The retention study (P5-03) has no stage-site arm and does not drive this decision. Rule, recommended by the planning audit and accepted by the owner on 2026-11-13 (the owner confirms the numbers in `docs/METRICS.md` by 2026-11-30): it counts only if each site has at least 30 first-step views of the QuickStart and the hub has at least 30 entries to the stage site in the window. Then **go** if the stage site's completion proxy is at least the main site's and the switch rate is 25% or lower; **revise** if one holds; **stop** if neither. If the minimum is not met, **extend** once by 4 weeks (to 2027-01-13); if still not met, record "inconclusive" and build no further site. The thresholds are judgment values with no research source. Override copy in `sites/clear-thinking/overrides/` is frozen from 2026-11-13 until the decision, so reader findings (P9-05) are logged and applied afterwards | `docs/METRICS.md`, [review.md](review.md) | Rule in `docs/METRICS.md` by 2026-11-30; the decision, both proxies and the view counts recorded in the decision log | P10-01a, P10-04a |
+| [P9-06](https://github.com/paruff/integral-education/issues/529) | FR-19 | Compare the first site with the main site after 8 weeks, counting from its publication on 2026-10-21 (decision due 2026-12-16). The comparison is concurrent: there is no pre-launch baseline. This is an **engagement** decision, not a learning one. It uses only the completion proxy and the switch-rate proxy from `analytics-decision.md`, both labelled as proxies, for the `amber-to-rational` QuickStart on each site. The retention study (P5-03) has no stage-site arm and does not drive this decision. Rule, recommended by the planning audit and accepted by the owner on 2026-11-13 (the owner confirms the numbers in `docs/METRICS.md` by 2026-11-30): it counts only if each site has at least 30 first-step views of the QuickStart and the hub has at least 30 entries to the stage site in the window. Then **go** if the stage site's completion proxy is at least the main site's and the switch rate is 25% or lower; **revise** if one holds; **stop** if neither. If the minimum is not met, **extend** once by 4 weeks (to 2027-01-13); if still not met, record "inconclusive". The next site may then be drafted, and is published only after a reader pass (changed 2026-12-30, P9-08; `docs/METRICS.md`). The thresholds are judgment values with no research source. Override copy in `sites/clear-thinking/overrides/` is frozen from 2026-11-13 until the decision, so reader findings (P9-05) are logged and applied afterwards | `docs/METRICS.md`, [review.md](review.md) | Rule in `docs/METRICS.md` by 2026-11-30; the decision, both proxies and the view counts recorded in the decision log | P10-01a, P10-04a |
 | [P9-07](https://github.com/paruff/integral-education/issues/720) | FR-17, NFR-05 | Show module titles instead of raw ids in "View my stored data" on My Progress. Only the display changes, not what is stored. Page URLs keep their ids until P12-03 | `src/utils/moduleTitle.js`, `docs/my-progress.mdx` | `tests/module-title.test.mjs`: no module id is shown on any stage site, every entry still appears, and the learner's own writing is unchanged | P9-02 |
+| [P9-08](https://github.com/paruff/integral-education/issues/731) | FR-17, FR-18 | Plan three stage sites, one per path, built one at a time: Amber → Rational (published), Rational → Pluralistic, Pluralistic → Integral. Change the inconclusive branch of the P9-06 rule so the second may be drafted, and is published only after a reader pass. No content or site config changes | `docs/METRICS.md`, this file, [specification.md](specification.md) (flagged concern 4), `STAGE-SITES.md`, [review.md](review.md) | The files agree on the rule, and this file and `STAGE-SITES.md` on the order; the Product Owner merges before the P9-06 decision date | P9-01 |
 
 ## P10 — Success metrics (FR-19)
 
@@ -217,7 +221,7 @@ backlog; that file wrote of forks, which P9-01 replaced with stage sites.
 | P7-01 | FR-01, FR-14 | Create the Tier 2 `amber-shadow-moral-certainty` module [11] | Safety Lead sign-off (P1-03 names the reviewer) |
 | P7-02 | FR-17 | `[HUMAN-REQUIRED]` Stage-member review of `amber-shadow-moral-certainty` [13] | P7-01 |
 | P7-03 | FR-06, FR-17 | Zero prohibited vocabulary in each stage site's learner-facing copy [14]. For Clear Thinking this is `check-site-vocabulary.mjs --strict`; repeat per new site | P7-13 |
-| P7-04 | FR-18 | Scope note, `sites/sites.json` entry, config and named owners for each further stage site [15–17, 22, 23: were fork charters, configs and RACI] | P7-13 |
+| P7-04 | FR-18 | Scope note, `sites/sites.json` entry, config and named owners for each further stage site [15–17, 22, 23: were fork charters, configs and RACI]. The scope note says what help from other people the path asks for, checked against [intent.md](intent.md) (learners work alone). Give the path's quiz result a `siteKey` in `src/pages/start.js` when the site is published | P7-13 |
 | P7-05 | FR-01 | Verify the emotional and interpersonal safety addendum on every module in a new site's scope [18] | P7-13 |
 | P7-06 | FR-17 | `[HUMAN-REQUIRED]` Superiority check on every module of the Pluralistic → Integral site [24] | P7-13 |
 | P7-07 | FR-14 | Pre/trans note check on that site's modules touching non-ordinary states or somatic content [25] | P7-13 |
@@ -226,7 +230,7 @@ backlog; that file wrote of forks, which P9-01 replaced with stage sites.
 | P7-10 | FR-01 | Archaic/Magic/Red somatic modules [27] | A decision on embodied (audio/movement) delivery |
 | P7-11 | FR-01 | Create `somatic-line-regulation-foundations` [28] | — |
 | P7-12 | FR-01 | Create `somatic-line-co-regulation` [29] | — |
-| P7-13 | FR-18 | Second and third stage sites (Rational → Pluralistic, Pluralistic → Integral), and where Magic/Red content sits (`STAGE-SITES.md`) | P9-06 says go |
+| P7-13 | FR-18 | Second and third stage sites (Rational → Pluralistic, then Pluralistic → Integral), one at a time, and where Magic/Red content sits (`STAGE-SITES.md`) | P9-06 says go, or is inconclusive (P9-08: draft, then publish after a reader pass) |
 
 ## Risks
 
@@ -238,7 +242,7 @@ backlog; that file wrote of forks, which P9-01 replaced with stage sites.
 | Retention study sample is small | High | Medium | Label results preliminary; report intervals |
 | AI fabricates citations during backfill | Medium | High | Human checks every citation against its source |
 | No Tier 2 safety reviewer | High | Medium | P1-03; P2–P6 don't depend on it |
-| Stage-specific language and sites don't improve learning | Medium | High | One site first; compare on FR-19 before building more (P9-06) |
+| Stage-specific language and sites don't improve learning | Medium | High | Compare the first site on FR-19 before publishing more (P9-06). If inconclusive, a reader pass before the next is published (P9-08), which does not test whether it helps |
 | Learners pick the wrong stage site | Medium | Medium | Descriptive hub, "choose again" route, track switches (FR-19) |
 | Stage-register rewrites conflict with the main site's wording | Medium | Medium | Site-specific copy lives in per-site pages or partials; shared modules stay neutral |
 | Diagrams become decoration | Medium | Low | FR-16 checklist: every visual must explain something |

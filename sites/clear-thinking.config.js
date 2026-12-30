@@ -49,12 +49,14 @@ module.exports = {
       items: [
         { to: '/docs/quickstarts/amber-to-rational', position: 'left', label: 'Start' },
         { to: '/docs/my-progress', position: 'left', label: 'My Progress' },
+        { to: '/docs/safety/crisis-resources', position: 'right', label: 'Crisis help' },
         // FR-18: the only way out of a stage site is the hub's "choose again" route.
         { href: 'https://paruff.github.io/integral-education/start', position: 'right', label: 'Not the right fit? Choose again', 'data-goatcounter-click': 'choose-again' },
       ],
     },
     footer: {
       style: 'dark',
+      links: [{ to: '/docs/safety/crisis-resources', label: 'In a crisis? Find help' }],
       copyright: `Content licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Built with Docusaurus.<br/>${analytics.privacyNote}`,
     },
   },

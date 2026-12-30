@@ -54,10 +54,11 @@
     "fast-uri": "3.1.9",
     "tinypool": "^2.1.2",
     "websocket-driver": "^0.8.3",
-    "domutils": "^4.1.2",
     "parse5": "^8.1.1",
     "css-what": "^8.1.0",
-    "uuid": "^11.1.1"
+    "sockjs": {
+      "uuid": "^11.1.1"
+    }
   },
   "engines": {
     "node": ">=24"

@@ -58,4 +58,4 @@ are judgment values with no research source. Both measures are proxies
 
 | Date | Reader finding or copy change | Applied |
 | --- | --- | --- |
-| | | |
+| 2026-12-29 | Main-site claims and page errors fixed on the home, about and modules pages (P13-01). Clear Thinking overrides unchanged. This may change who reaches the main-site path | On merge |

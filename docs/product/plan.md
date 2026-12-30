@@ -181,6 +181,19 @@ keys once and keeps the old ones). The copy rewrites the keys of `modules` and
 | [P12-03](https://github.com/paruff/integral-education/issues/630) | NFR-07 | Rename docs, components and URLs per stage, one PR per stage, in the order Traditional, Rational, Pluralistic, Integral, Magical, Egocentric (step 4). Redirects use `@docusaurus/plugin-client-redirects`, pinned to the same version as `@docusaurus/core`, configured in `docusaurus.config.js` and in each `sites/*.config.js` (`clear-thinking.config.js` replaces `plugins`, so it needs its own entry). The old→new URL list is generated from the crosswalk in `developmental-vocabulary` and committed as `src/data/stage-redirects.json`. Each PR also updates every file that names a renamed slug, and the stage-site files: `sites/sites.json`, `sites/clear-thinking.config.js`, `sites/clear-thinking.sidebars.js`, `sites/clear-thinking/pages/index.js`, and the filenames under `sites/clear-thinking/overrides/docs/` and its patches. It starts only after P9-06 is decided, so analytics paths are not split mid-window | `docs/**`, `src/components/`, `.agents/`, `sidebars.js`, `src/pages/index.js`, `src/pages/start.js`, `src/data/pathways.json`, `src/data/moduleNav.js`, `src/data/stage-redirects.json` (create), `src/data/stage-id-map.json` (create), `src/utils/learnerData.js`, `src/components/ModuleMeta/index.js`, `scripts/audit-a11y.mjs` (line 20), `tests/module-footer.test.mjs`, `sites/**` as listed in the task, `docusaurus.config.js`, `package.json` | Every old URL in `stage-redirects.json` resolves (new test in `tests/site-tools.test.mjs`); progress saved under an old doc id still shows under the new id (`tests/use-progress.test.mjs`, `tests/learner-data.test.mjs`); no stage site links to another stage (`tests/check-site-links.test.mjs`); `npm run build` and `node scripts/build-sites.mjs --strict` pass | P12-02, P9-06 |
 | [P12-04](https://github.com/paruff/integral-education/issues/631) | NFR-07 | Remove the old values and aliases (step 5). The check is `node scripts/check-stage-names.mjs` (create), which fails on any old stage name outside the crosswalk and the `docs/product/specification.md` Sources; it runs in lefthook and CI | `scripts/validate-frontmatter.js`, `scripts/check-aqal-tags.mjs`, `scripts/check-stage-names.mjs` (create), `lefthook.yml`, `.agents/skills/developmental-vocabulary/SKILL.md` | `check-stage-names.mjs` passes in CI; a seeded old value fails it; an alias accepted in P12-02 is rejected here (`tests/site-tools.test.mjs`) | P12-03 |
 
+## P13 — Claims and page fixes (outside the current goal)
+
+The Product Owner's exception to one goal at a time: public wording that goes
+further than [intent.md](intent.md) allows, and visible page errors, are fixed
+now rather than after G4. It touches the main site only; the copy freeze on
+`sites/clear-thinking/overrides/` holds. Changing main-site pages inside the
+P9-06 window can change who reaches the main-site QuickStart, so note the
+merge date in `docs/METRICS.md`.
+
+| ID | Spec | Task | Files | Proof | Depends |
+| --- | --- | --- | --- | --- | --- |
+| [P13-01](https://github.com/paruff/integral-education/issues/729) | FR-14 | Match the home page and "What This Platform Can and Cannot Do" to the intent (frameworks are a lens; no unsourced population figures; no coaches, educators or teams as audience). Fix the unreadable level labels, the module count, levels and times on the home page, the fork wording on the Modules page and the footer link to the internal charter | `src/pages/index.js`, `docs/about/what-this-platform-does.md`, `src/css/custom.css`, `docusaurus.config.js`, `sidebars.js` | `npm test` and `npm run build` pass; labels readable in light and dark mode; `sites/clear-thinking/overrides/` unchanged | — |
+
 ## Later (no milestone)
 
 Not started and not issued. A row gets an issue when it is pulled into a

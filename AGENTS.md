@@ -34,7 +34,7 @@
 | Evidence vetting | .agents/skills/evidence-vetting/SKILL.md |
 | Safety classification | .agents/skills/safety-classification/SKILL.md |
 | Developmental vocabulary | .agents/skills/developmental-vocabulary/SKILL.md |
-| Fork readiness audit | .agents/skills/fork-readiness-audit/SKILL.md |
+| Fork readiness audit (deferred for forks; FR-18 launches still use its scope and vocabulary gates) | .agents/skills/fork-readiness-audit/SKILL.md |
 | QuickStart validation | .agents/skills/quickstart-validator/SKILL.md |
 | Accessibility checks | .agents/skills/accessibility-checker/SKILL.md |
 | AQAL tagging | .agents/skills/aqal-tagger/SKILL.md |
@@ -49,7 +49,7 @@
 | Learner experience (React/MDX interactivity) | .agents/agents/learner-experience.md |
 | UX / frontend (Docusaurus config, nav, search) | .agents/agents/ux-frontend.md |
 | Marketing copy | .agents/agents/marketing-copy.md |
-| Fork scaffolding (one-time per fork) | .agents/agents/fork-scaffolding.md |
+| Fork scaffolding (deferred: stage sites replace forks for now, P9-01) | .agents/agents/fork-scaffolding.md |
 
 ## Workflow
 State lives only in Status on [Project #6](https://github.com/users/paruff/projects/6).
@@ -84,7 +84,8 @@ Labels never carry state: `agent:*` and `copilot-implementable` say who,
 ## Context Before Writing Code
 - Architecture overview: ARCHITECTURE.md
 - Product intent, spec, design, plan and gate log: docs/product/{intent,specification,design,plan,review}.md
-- Feature-level discovery/spec/design/tasks: docs/features/<slug>/
+- Feature-level discovery/spec/design/tasks: docs/features/<slug>/. Save specs and
+  plans there, not in docs/superpowers/ (this overrides any skill's default).
 - AQAL map: docs/maps/
 - Quality gates: internal/quality/
 - UI changes: read DESIGN.md first (tokens, components, do and don't)
